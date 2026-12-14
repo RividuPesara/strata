@@ -1,0 +1,7866 @@
+{
+  "ostree-commit-from" : "271716dd94cca3ae2928436a2b3e6005f8a2fd3f4c8aa0b0e2959a9034ba8b2d",
+  "ostree-commit-to" : "b583d0c993e840d487b07bb8540da3be2507323cf92479298e78b7cf4453509f",
+  "pkgdiff" : [
+    [
+      "containerd",
+      0,
+      {
+        "NewPackage" : [
+          "containerd",
+          "2.4.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ncurses-term",
+      0,
+      {
+        "NewPackage" : [
+          "ncurses-term",
+          "6.6-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "runc",
+      0,
+      {
+        "NewPackage" : [
+          "runc",
+          "2:1.5.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "7zip-standalone",
+      1,
+      {
+        "PreviousPackage" : [
+          "7zip-standalone",
+          "26.06-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "NetworkManager-team",
+      1,
+      {
+        "PreviousPackage" : [
+          "NetworkManager-team",
+          "1:1.58.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "SDL2_image",
+      1,
+      {
+        "PreviousPackage" : [
+          "SDL2_image",
+          "2.8.12-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "SLOF",
+      1,
+      {
+        "PreviousPackage" : [
+          "SLOF",
+          "20220719-11.git6b6c16b4.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "android-tools",
+      1,
+      {
+        "PreviousPackage" : [
+          "android-tools",
+          "1:37.0.0p1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "appstream-compose",
+      1,
+      {
+        "PreviousPackage" : [
+          "appstream-compose",
+          "1.1.3-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "augeas-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "augeas-libs",
+          "1.14.2-0.13.20260408gitada6219.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bcc",
+      1,
+      {
+        "PreviousPackage" : [
+          "bcc",
+          "0.36.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bcc-tools",
+      1,
+      {
+        "PreviousPackage" : [
+          "bcc-tools",
+          "0.36.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "blake3",
+      1,
+      {
+        "PreviousPackage" : [
+          "blake3",
+          "1.8.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bpftop",
+      1,
+      {
+        "PreviousPackage" : [
+          "bpftop",
+          "0.9.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bpftrace",
+      1,
+      {
+        "PreviousPackage" : [
+          "bpftrace",
+          "0.26.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bsdunzip",
+      1,
+      {
+        "PreviousPackage" : [
+          "bsdunzip",
+          "3.8.9-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "cascadia-code-fonts",
+      1,
+      {
+        "PreviousPackage" : [
+          "cascadia-code-fonts",
+          "2407.24-5.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "ccache",
+      1,
+      {
+        "PreviousPackage" : [
+          "ccache",
+          "4.13.6-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "clang22-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "clang22-libs",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "clang22-resource-filesystem",
+      1,
+      {
+        "PreviousPackage" : [
+          "clang22-resource-filesystem",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "clevis",
+      1,
+      {
+        "PreviousPackage" : [
+          "clevis",
+          "25-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "clevis-luks",
+      1,
+      {
+        "PreviousPackage" : [
+          "clevis-luks",
+          "25-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "clevis-pin-tpm2",
+      1,
+      {
+        "PreviousPackage" : [
+          "clevis-pin-tpm2",
+          "0.5.5-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "cockpit-bridge",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-bridge",
+          "374-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-machines",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-machines",
+          "360-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-networkmanager",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-networkmanager",
+          "374-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-ostree",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-ostree",
+          "1:225-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-podman",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-podman",
+          "132-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-selinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-selinux",
+          "374-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-storaged",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-storaged",
+          "374-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cockpit-system",
+      1,
+      {
+        "PreviousPackage" : [
+          "cockpit-system",
+          "374-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "code",
+      1,
+      {
+        "PreviousPackage" : [
+          "code",
+          "1.149.0-1796167774.el8",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "compiler-rt22",
+      1,
+      {
+        "PreviousPackage" : [
+          "compiler-rt22",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "containerd.io",
+      1,
+      {
+        "PreviousPackage" : [
+          "containerd.io",
+          "2.4.2-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "cowsql",
+      1,
+      {
+        "PreviousPackage" : [
+          "cowsql",
+          "1.15.9-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "daxctl-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "daxctl-libs",
+          "85-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dbus-daemon",
+      1,
+      {
+        "PreviousPackage" : [
+          "dbus-daemon",
+          "1:1.16.4-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dbus-x11",
+      1,
+      {
+        "PreviousPackage" : [
+          "dbus-x11",
+          "1:1.16.4-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "debugedit",
+      1,
+      {
+        "PreviousPackage" : [
+          "debugedit",
+          "5.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "device-mapper-multipath",
+      1,
+      {
+        "PreviousPackage" : [
+          "device-mapper-multipath",
+          "0.14.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "device-mapper-multipath-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "device-mapper-multipath-libs",
+          "0.14.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dhcpcd",
+      1,
+      {
+        "PreviousPackage" : [
+          "dhcpcd",
+          "10.5.2-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "docker-buildx-plugin",
+      1,
+      {
+        "PreviousPackage" : [
+          "docker-buildx-plugin",
+          "0.39.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "docker-ce",
+      1,
+      {
+        "PreviousPackage" : [
+          "docker-ce",
+          "3:29.10.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "docker-ce-cli",
+      1,
+      {
+        "PreviousPackage" : [
+          "docker-ce-cli",
+          "1:29.10.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "docker-ce-rootless-extras",
+      1,
+      {
+        "PreviousPackage" : [
+          "docker-ce-rootless-extras",
+          "29.10.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "docker-compose-plugin",
+      1,
+      {
+        "PreviousPackage" : [
+          "docker-compose-plugin",
+          "5.8.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dwz",
+      1,
+      {
+        "PreviousPackage" : [
+          "dwz",
+          "0.17-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dyninst",
+      1,
+      {
+        "PreviousPackage" : [
+          "dyninst",
+          "13.0.0-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ed",
+      1,
+      {
+        "PreviousPackage" : [
+          "ed",
+          "1.22.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "edk2-aarch64",
+      1,
+      {
+        "PreviousPackage" : [
+          "edk2-aarch64",
+          "20261117-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "edk2-loongarch64",
+      1,
+      {
+        "PreviousPackage" : [
+          "edk2-loongarch64",
+          "20261117-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "edk2-ovmf",
+      1,
+      {
+        "PreviousPackage" : [
+          "edk2-ovmf",
+          "20261117-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "edk2-riscv64",
+      1,
+      {
+        "PreviousPackage" : [
+          "edk2-riscv64",
+          "20261117-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "edk2-shell-aa64",
+      1,
+      {
+        "PreviousPackage" : [
+          "edk2-shell-aa64",
+          "20261117-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "edk2-shell-x64",
+      1,
+      {
+        "PreviousPackage" : [
+          "edk2-shell-x64",
+          "20261117-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "elfutils",
+      1,
+      {
+        "PreviousPackage" : [
+          "elfutils",
+          "0.197-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "elfutils-debuginfod-client-devel",
+      1,
+      {
+        "PreviousPackage" : [
+          "elfutils-debuginfod-client-devel",
+          "0.197-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "elfutils-devel",
+      1,
+      {
+        "PreviousPackage" : [
+          "elfutils-devel",
+          "0.197-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "flatpak-builder",
+      1,
+      {
+        "PreviousPackage" : [
+          "flatpak-builder",
+          "1.4.12-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gdb-minimal",
+      1,
+      {
+        "PreviousPackage" : [
+          "gdb-minimal",
+          "18.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gdisk",
+      1,
+      {
+        "PreviousPackage" : [
+          "gdisk",
+          "1.0.10-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "git",
+      1,
+      {
+        "PreviousPackage" : [
+          "git",
+          "2.56.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "git-lfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "git-lfs",
+          "3.7.1-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "git-subtree",
+      1,
+      {
+        "PreviousPackage" : [
+          "git-subtree",
+          "2.56.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "git-svn",
+      1,
+      {
+        "PreviousPackage" : [
+          "git-svn",
+          "2.56.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "glusterfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "glusterfs",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "glusterfs-cli",
+      1,
+      {
+        "PreviousPackage" : [
+          "glusterfs-cli",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "glusterfs-client-xlators",
+      1,
+      {
+        "PreviousPackage" : [
+          "glusterfs-client-xlators",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "glusterfs-fuse",
+      1,
+      {
+        "PreviousPackage" : [
+          "glusterfs-fuse",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gnutls-utils",
+      1,
+      {
+        "PreviousPackage" : [
+          "gnutls-utils",
+          "3.8.14-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gperftools-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "gperftools-libs",
+          "2.18.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gtk-vnc2",
+      1,
+      {
+        "PreviousPackage" : [
+          "gtk-vnc2",
+          "1.5.0-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "guestfs-tools",
+      1,
+      {
+        "PreviousPackage" : [
+          "guestfs-tools",
+          "1.57.5-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gvisor-tap-vsock",
+      1,
+      {
+        "PreviousPackage" : [
+          "gvisor-tap-vsock",
+          "6:0.9.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gvisor-tap-vsock-gvforwarder",
+      1,
+      {
+        "PreviousPackage" : [
+          "gvisor-tap-vsock-gvforwarder",
+          "6:0.9.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gvnc",
+      1,
+      {
+        "PreviousPackage" : [
+          "gvnc",
+          "1.5.0-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "hexedit",
+      1,
+      {
+        "PreviousPackage" : [
+          "hexedit",
+          "1.6-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "hivex-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "hivex-libs",
+          "1.3.24-23.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "igvm-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "igvm-libs",
+          "0.4.0-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "incus",
+      1,
+      {
+        "PreviousPackage" : [
+          "incus",
+          "6.23-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "incus-agent",
+      1,
+      {
+        "PreviousPackage" : [
+          "incus-agent",
+          "6.23-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "incus-client",
+      1,
+      {
+        "PreviousPackage" : [
+          "incus-client",
+          "6.23-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "iotop-c",
+      1,
+      {
+        "PreviousPackage" : [
+          "iotop-c",
+          "1.33-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "iproute-tc",
+      1,
+      {
+        "PreviousPackage" : [
+          "iproute-tc",
+          "7.0.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ipxe-roms-qemu",
+      1,
+      {
+        "PreviousPackage" : [
+          "ipxe-roms-qemu",
+          "1:2.0.0^20260614git13a83f4-6.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "iscsi-initiator-utils",
+      1,
+      {
+        "PreviousPackage" : [
+          "iscsi-initiator-utils",
+          "6.2.1.12-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "iscsi-initiator-utils-iscsiuio",
+      1,
+      {
+        "PreviousPackage" : [
+          "iscsi-initiator-utils-iscsiuio",
+          "6.2.1.12-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "isns-utils-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "isns-utils-libs",
+          "0.103-8.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "jose",
+      1,
+      {
+        "PreviousPackage" : [
+          "jose",
+          "14-8.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-devel",
+      1,
+      {
+        "PreviousPackage" : [
+          "kernel-devel",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kf5-filesystem",
+      1,
+      {
+        "PreviousPackage" : [
+          "kf5-filesystem",
+          "5.116.0-7.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libblkio",
+      1,
+      {
+        "PreviousPackage" : [
+          "libblkio",
+          "1.5.0-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libblockdev-btrfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "libblockdev-btrfs",
+          "3.6.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libblockdev-lvm",
+      1,
+      {
+        "PreviousPackage" : [
+          "libblockdev-lvm",
+          "3.6.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libburn",
+      1,
+      {
+        "PreviousPackage" : [
+          "libburn",
+          "1.5.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcacard",
+      1,
+      {
+        "PreviousPackage" : [
+          "libcacard",
+          "3:2.8.2-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcgroup",
+      1,
+      {
+        "PreviousPackage" : [
+          "libcgroup",
+          "3.0-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libconfig",
+      1,
+      {
+        "PreviousPackage" : [
+          "libconfig",
+          "1.8.2-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libfdt",
+      1,
+      {
+        "PreviousPackage" : [
+          "libfdt",
+          "1.8.1-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libgfapi0",
+      1,
+      {
+        "PreviousPackage" : [
+          "libgfapi0",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libgfrpc0",
+      1,
+      {
+        "PreviousPackage" : [
+          "libgfrpc0",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libgfxdr0",
+      1,
+      {
+        "PreviousPackage" : [
+          "libgfxdr0",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libglusterfs0",
+      1,
+      {
+        "PreviousPackage" : [
+          "libglusterfs0",
+          "11.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libguestfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "libguestfs",
+          "1:1.61.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libguestfs-appliance",
+      1,
+      {
+        "PreviousPackage" : [
+          "libguestfs-appliance",
+          "1:1.61.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libguestfs-xfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "libguestfs-xfs",
+          "1:1.61.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libiscsi",
+      1,
+      {
+        "PreviousPackage" : [
+          "libiscsi",
+          "1.20.3-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libisoburn",
+      1,
+      {
+        "PreviousPackage" : [
+          "libisoburn",
+          "1.5.8-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libisofs",
+      1,
+      {
+        "PreviousPackage" : [
+          "libisofs",
+          "1.5.8-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libjose",
+      1,
+      {
+        "PreviousPackage" : [
+          "libjose",
+          "14-8.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libldm",
+      1,
+      {
+        "PreviousPackage" : [
+          "libldm",
+          "0.2.5-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libluksmeta",
+      1,
+      {
+        "PreviousPackage" : [
+          "libluksmeta",
+          "11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libnbd",
+      1,
+      {
+        "PreviousPackage" : [
+          "libnbd",
+          "1.25.9-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libnl3-cli",
+      1,
+      {
+        "PreviousPackage" : [
+          "libnl3-cli",
+          "3.12.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libomp22",
+      1,
+      {
+        "PreviousPackage" : [
+          "libomp22",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libomp22-devel",
+      1,
+      {
+        "PreviousPackage" : [
+          "libomp22-devel",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libpanel",
+      1,
+      {
+        "PreviousPackage" : [
+          "libpanel",
+          "1.10.4-8.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libphodav",
+      1,
+      {
+        "PreviousPackage" : [
+          "libphodav",
+          "3.0-15.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libpmem",
+      1,
+      {
+        "PreviousPackage" : [
+          "libpmem",
+          "2.1.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libpmemobj",
+      1,
+      {
+        "PreviousPackage" : [
+          "libpmemobj",
+          "2.1.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "librados2",
+      1,
+      {
+        "PreviousPackage" : [
+          "librados2",
+          "2:21.2.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "librbd1",
+      1,
+      {
+        "PreviousPackage" : [
+          "librbd1",
+          "2:21.2.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "librdmacm",
+      1,
+      {
+        "PreviousPackage" : [
+          "librdmacm",
+          "64.0-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libretls",
+      1,
+      {
+        "PreviousPackage" : [
+          "libretls",
+          "3.8.1-9.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libserf",
+      1,
+      {
+        "PreviousPackage" : [
+          "libserf",
+          "1.3.10-15.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libslirp",
+      1,
+      {
+        "PreviousPackage" : [
+          "libslirp",
+          "4.9.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libsysprof",
+      1,
+      {
+        "PreviousPackage" : [
+          "libsysprof",
+          "51.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libteam",
+      1,
+      {
+        "PreviousPackage" : [
+          "libteam",
+          "1.32-14.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libtpms",
+      1,
+      {
+        "PreviousPackage" : [
+          "libtpms",
+          "0.10.2-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libtracefs",
+      1,
+      {
+        "PreviousPackage" : [
+          "libtracefs",
+          "1.8.1-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-client",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-client",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-client-qemu",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-client-qemu",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-common",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-common",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-config-network",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-config-network",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-config-nwfilter",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-config-nwfilter",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-ch",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-ch",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-interface",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-interface",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-libxl",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-libxl",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-lxc",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-lxc",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-network",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-network",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-nodedev",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-nodedev",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-nwfilter",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-nwfilter",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-qemu",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-qemu",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-secret",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-secret",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-core",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-disk",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-disk",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-gluster",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-gluster",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-iscsi",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-iscsi",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-iscsi-direct",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-iscsi-direct",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-logical",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-logical",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-mpath",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-mpath",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-rbd",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-rbd",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-storage-scsi",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-storage-scsi",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-driver-vbox",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-driver-vbox",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-kvm",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-kvm",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-lock",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-lock",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-log",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-log",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-plugin-lockd",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-plugin-lockd",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-daemon-proxy",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-daemon-proxy",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-dbus",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-dbus",
+          "1.4.1-10.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-glib",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-glib",
+          "5.0.0-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-libs",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-nss",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-nss",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libvirt-ssh-proxy",
+      1,
+      {
+        "PreviousPackage" : [
+          "libvirt-ssh-proxy",
+          "12.6.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libwsman1",
+      1,
+      {
+        "PreviousPackage" : [
+          "libwsman1",
+          "2.8.1-22.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libxdp",
+      1,
+      {
+        "PreviousPackage" : [
+          "libxdp",
+          "1.6.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "llvm22-filesystem",
+      1,
+      {
+        "PreviousPackage" : [
+          "llvm22-filesystem",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "llvm22-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "llvm22-libs",
+          "22.1.8-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "lsscsi",
+      1,
+      {
+        "PreviousPackage" : [
+          "lsscsi",
+          "0.32-17.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "luksmeta",
+      1,
+      {
+        "PreviousPackage" : [
+          "luksmeta",
+          "11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "lxc",
+      1,
+      {
+        "PreviousPackage" : [
+          "lxc",
+          "7.0.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "lxc-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "lxc-libs",
+          "7.0.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "lxc-templates",
+      1,
+      {
+        "PreviousPackage" : [
+          "lxc-templates",
+          "7.0.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "lxcfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "lxcfs",
+          "7.0.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "lzop",
+      1,
+      {
+        "PreviousPackage" : [
+          "lzop",
+          "1.04-19.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mdevctl",
+      1,
+      {
+        "PreviousPackage" : [
+          "mdevctl",
+          "1.4.0-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mingw-srvany-redistributable",
+      1,
+      {
+        "PreviousPackage" : [
+          "mingw-srvany-redistributable",
+          "1.1-14.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "mkisofs",
+      1,
+      {
+        "PreviousPackage" : [
+          "mkisofs",
+          "10:2024.03.21-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-basic-filters",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-basic-filters",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-basic-plugins",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-basic-plugins",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-curl-plugin",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-curl-plugin",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-nbd-plugin",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-nbd-plugin",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-selinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-selinux",
+          "1.48.1-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "nbdkit-server",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-server",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-ssh-plugin",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-ssh-plugin",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nbdkit-vddk-plugin",
+      1,
+      {
+        "PreviousPackage" : [
+          "nbdkit-vddk-plugin",
+          "1.48.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ndctl-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "ndctl-libs",
+          "85-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "netcat",
+      1,
+      {
+        "PreviousPackage" : [
+          "netcat",
+          "1.238-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nicstat",
+      1,
+      {
+        "PreviousPackage" : [
+          "nicstat",
+          "1.95-29.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "numactl",
+      1,
+      {
+        "PreviousPackage" : [
+          "numactl",
+          "2.0.19-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "numad",
+      1,
+      {
+        "PreviousPackage" : [
+          "numad",
+          "0.5-51.20251104git.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "openbios",
+      1,
+      {
+        "PreviousPackage" : [
+          "openbios",
+          "1:20240913-3.gitc3a19c1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "osbuild",
+      1,
+      {
+        "PreviousPackage" : [
+          "osbuild",
+          "196-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "osbuild-initrd",
+      1,
+      {
+        "PreviousPackage" : [
+          "osbuild-initrd",
+          "196-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "osbuild-selinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "osbuild-selinux",
+          "196-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "parted",
+      1,
+      {
+        "PreviousPackage" : [
+          "parted",
+          "3.7.13-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "patch",
+      1,
+      {
+        "PreviousPackage" : [
+          "patch",
+          "2.8-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "perl-Error",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-Error",
+          "1:0.17030-4.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "perl-Git",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-Git",
+          "2.56.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "perl-Git-SVN",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-Git-SVN",
+          "2.56.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "perl-Memoize",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-Memoize",
+          "1.17-527.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "perl-TermReadKey",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-TermReadKey",
+          "2.38-29.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "perl-YAML",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-YAML",
+          "1.32.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "perl-lib",
+      1,
+      {
+        "PreviousPackage" : [
+          "perl-lib",
+          "0.65-527.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "podman-compose",
+      1,
+      {
+        "PreviousPackage" : [
+          "podman-compose",
+          "1.6.0-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "podman-machine",
+      1,
+      {
+        "PreviousPackage" : [
+          "podman-machine",
+          "5:6.2.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "podman-tui",
+      1,
+      {
+        "PreviousPackage" : [
+          "podman-tui",
+          "2.0.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-attrs",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-attrs",
+          "26.1.0-4.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-bcc",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-bcc",
+          "0.36.1-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-dotenv",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-dotenv",
+          "1.2.2-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-dotenv+cli",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-dotenv+cli",
+          "1.2.2-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-jsonschema",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-jsonschema",
+          "4.26.0-10.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-jsonschema-specifications",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-jsonschema-specifications",
+          "2025.9.1-4.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-librepo",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-librepo",
+          "1.22.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-libvirt",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-libvirt",
+          "12.6.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-libxml2",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-libxml2",
+          "2.15.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-lxml",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-lxml",
+          "6.1.1-7.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-netaddr",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-netaddr",
+          "1.3.0-15.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-osbuild",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-osbuild",
+          "196-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-referencing",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-referencing",
+          "0.37.0-4.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-rpds-py",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-rpds-py",
+          "2026.6.3-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-rpm",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-rpm",
+          "6.1.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-systemd",
+      1,
+      {
+        "PreviousPackage" : [
+          "python3-systemd",
+          "236-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qatlib",
+      1,
+      {
+        "PreviousPackage" : [
+          "qatlib",
+          "26.08.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qatlib-service",
+      1,
+      {
+        "PreviousPackage" : [
+          "qatlib-service",
+          "26.08.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qatzip-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "qatzip-libs",
+          "2.0.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-alsa",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-alsa",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-dbus",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-dbus",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-jack",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-jack",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-oss",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-oss",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-pa",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-pa",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-pipewire",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-pipewire",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-sdl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-sdl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-audio-spice",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-audio-spice",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-blkio",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-blkio",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-curl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-curl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-dmg",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-dmg",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-iscsi",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-iscsi",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-nfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-nfs",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-rbd",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-rbd",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-block-ssh",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-block-ssh",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-char-baum",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-char-baum",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-char-spice",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-char-spice",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-common",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-common",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-qxl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-qxl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-vhost-user-gpu",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-vhost-user-gpu",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu-ccw",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu-ccw",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu-gl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu-gl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu-pci",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu-pci",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu-pci-gl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu-pci-gl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu-pci-rutabaga",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu-pci-rutabaga",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-gpu-rutabaga",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-gpu-rutabaga",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-vga",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-vga",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-vga-gl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-vga-gl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-display-virtio-vga-rutabaga",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-display-virtio-vga-rutabaga",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-uefi-vars",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-uefi-vars",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-usb-host",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-usb-host",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-usb-redirect",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-usb-redirect",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-device-usb-smartcard",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-device-usb-smartcard",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-img",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-img",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-kvm",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-kvm",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-kvm-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-kvm-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-pr-helper",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-pr-helper",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-aarch64",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-aarch64",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-aarch64-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-aarch64-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-alpha",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-alpha",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-alpha-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-alpha-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-arm",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-arm",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-arm-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-arm-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-avr",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-avr",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-avr-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-avr-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-hexagon",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-hexagon",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-hexagon-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-hexagon-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-loongarch64",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-loongarch64",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-loongarch64-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-loongarch64-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-m68k",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-m68k",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-m68k-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-m68k-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-microblaze",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-microblaze",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-microblaze-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-microblaze-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-mips",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-mips",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-mips-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-mips-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-or1k",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-or1k",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-or1k-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-or1k-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-ppc",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-ppc",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-ppc-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-ppc-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-riscv",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-riscv",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-riscv-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-riscv-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-rx",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-rx",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-rx-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-rx-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-s390x",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-s390x",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-s390x-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-s390x-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-sh4",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-sh4",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-sh4-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-sh4-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-sparc",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-sparc",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-sparc-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-sparc-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-tricore",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-tricore",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-tricore-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-tricore-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-x86",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-x86",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-x86-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-x86-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-xtensa",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-xtensa",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-system-xtensa-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-system-xtensa-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-tools",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-tools",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-curses",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-curses",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-egl-headless",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-egl-headless",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-gtk",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-gtk",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-opengl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-opengl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-sdl",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-sdl",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-spice-app",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-spice-app",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-ui-spice-core",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-ui-spice-core",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-binfmt",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-binfmt",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-alpha",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-alpha",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-arm",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-arm",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-hexagon",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-hexagon",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-hppa",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-hppa",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-loongarch64",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-loongarch64",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-m68k",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-m68k",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-microblaze",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-microblaze",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-mips",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-mips",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-or1k",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-or1k",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-ppc",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-ppc",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-riscv",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-riscv",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-s390x",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-s390x",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-sh4",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-sh4",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-sparc",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-sparc",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-x86",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-x86",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "qemu-user-static-xtensa",
+      1,
+      {
+        "PreviousPackage" : [
+          "qemu-user-static-xtensa",
+          "2:11.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "raft",
+      1,
+      {
+        "PreviousPackage" : [
+          "raft",
+          "0.22.1-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "rutabaga-gfx-ffi",
+      1,
+      {
+        "PreviousPackage" : [
+          "rutabaga-gfx-ffi",
+          "0.1.3-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "schily-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "schily-libs",
+          "10:2024.03.21-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "scrub",
+      1,
+      {
+        "PreviousPackage" : [
+          "scrub",
+          "2.6.1-13.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "seabios-bin",
+      1,
+      {
+        "PreviousPackage" : [
+          "seabios-bin",
+          "1.17.0-17.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "seavgabios-bin",
+      1,
+      {
+        "PreviousPackage" : [
+          "seavgabios-bin",
+          "1.17.0-17.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "setroubleshoot-plugins",
+      1,
+      {
+        "PreviousPackage" : [
+          "setroubleshoot-plugins",
+          "3.3.15-8.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "setroubleshoot-server",
+      1,
+      {
+        "PreviousPackage" : [
+          "setroubleshoot-server",
+          "3.3.37-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "socat",
+      1,
+      {
+        "PreviousPackage" : [
+          "socat",
+          "1.8.1.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "spice-glib",
+      1,
+      {
+        "PreviousPackage" : [
+          "spice-glib",
+          "0.43-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "spice-gtk3",
+      1,
+      {
+        "PreviousPackage" : [
+          "spice-gtk3",
+          "0.43-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "spice-server",
+      1,
+      {
+        "PreviousPackage" : [
+          "spice-server",
+          "0.16.0-9.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "subversion",
+      1,
+      {
+        "PreviousPackage" : [
+          "subversion",
+          "1.15.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "subversion-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "subversion-libs",
+          "1.15.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "subversion-perl",
+      1,
+      {
+        "PreviousPackage" : [
+          "subversion-perl",
+          "1.15.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "supermin",
+      1,
+      {
+        "PreviousPackage" : [
+          "supermin",
+          "5.3.5-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "swtpm",
+      1,
+      {
+        "PreviousPackage" : [
+          "swtpm",
+          "0.10.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "swtpm-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "swtpm-libs",
+          "0.10.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "swtpm-selinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "swtpm-selinux",
+          "0.10.2-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "swtpm-tools",
+      1,
+      {
+        "PreviousPackage" : [
+          "swtpm-tools",
+          "0.10.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "syslinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "syslinux",
+          "6.04-0.38.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "syslinux-extlinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "syslinux-extlinux",
+          "6.04-0.38.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "syslinux-extlinux-nonlinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "syslinux-extlinux-nonlinux",
+          "6.04-0.38.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "syslinux-nonlinux",
+      1,
+      {
+        "PreviousPackage" : [
+          "syslinux-nonlinux",
+          "6.04-0.38.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "sysprof",
+      1,
+      {
+        "PreviousPackage" : [
+          "sysprof",
+          "51.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "sysprof-cli",
+      1,
+      {
+        "PreviousPackage" : [
+          "sysprof-cli",
+          "51.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemtap-client",
+      1,
+      {
+        "PreviousPackage" : [
+          "systemtap-client",
+          "5.6-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemtap-devel",
+      1,
+      {
+        "PreviousPackage" : [
+          "systemtap-devel",
+          "5.6-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemtap-runtime",
+      1,
+      {
+        "PreviousPackage" : [
+          "systemtap-runtime",
+          "5.6-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tbb",
+      1,
+      {
+        "PreviousPackage" : [
+          "tbb",
+          "2023.2.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "teamd",
+      1,
+      {
+        "PreviousPackage" : [
+          "teamd",
+          "1.32-14.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tiptop",
+      1,
+      {
+        "PreviousPackage" : [
+          "tiptop",
+          "2.3.2-8.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "trace-cmd",
+      1,
+      {
+        "PreviousPackage" : [
+          "trace-cmd",
+          "3.3.1-7.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "udica",
+      1,
+      {
+        "PreviousPackage" : [
+          "udica",
+          "0.2.8-14.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "udisks2-btrfs",
+      1,
+      {
+        "PreviousPackage" : [
+          "udisks2-btrfs",
+          "2.11.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "udisks2-iscsi",
+      1,
+      {
+        "PreviousPackage" : [
+          "udisks2-iscsi",
+          "2.11.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "udisks2-lvm2",
+      1,
+      {
+        "PreviousPackage" : [
+          "udisks2-lvm2",
+          "2.11.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "usbredir",
+      1,
+      {
+        "PreviousPackage" : [
+          "usbredir",
+          "0.15.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "utf8proc",
+      1,
+      {
+        "PreviousPackage" : [
+          "utf8proc",
+          "2.11.3-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "util-linux-script",
+      1,
+      {
+        "PreviousPackage" : [
+          "util-linux-script",
+          "2.42.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "virglrenderer",
+      1,
+      {
+        "PreviousPackage" : [
+          "virglrenderer",
+          "1.3.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "virt-install",
+      1,
+      {
+        "PreviousPackage" : [
+          "virt-install",
+          "5.1.0-5.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "virt-manager",
+      1,
+      {
+        "PreviousPackage" : [
+          "virt-manager",
+          "5.1.0-5.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "virt-manager-common",
+      1,
+      {
+        "PreviousPackage" : [
+          "virt-manager-common",
+          "5.1.0-5.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "virt-v2v",
+      1,
+      {
+        "PreviousPackage" : [
+          "virt-v2v",
+          "1:2.13.10-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "virt-viewer",
+      1,
+      {
+        "PreviousPackage" : [
+          "virt-viewer",
+          "11.0-20.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "virtiofsd",
+      1,
+      {
+        "PreviousPackage" : [
+          "virtiofsd",
+          "1.15.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "wtype",
+      1,
+      {
+        "PreviousPackage" : [
+          "wtype",
+          "0.4-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xdelta",
+      1,
+      {
+        "PreviousPackage" : [
+          "xdelta",
+          "3.1.0-25.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xen-libs",
+      1,
+      {
+        "PreviousPackage" : [
+          "xen-libs",
+          "4.21.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xen-licenses",
+      1,
+      {
+        "PreviousPackage" : [
+          "xen-licenses",
+          "4.21.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xorriso",
+      1,
+      {
+        "PreviousPackage" : [
+          "xorriso",
+          "1.5.8-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xz-devel",
+      1,
+      {
+        "PreviousPackage" : [
+          "xz-devel",
+          "1:5.8.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "yama-ptrace-enable",
+      1,
+      {
+        "PreviousPackage" : [
+          "yama-ptrace-enable",
+          "0.197-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "ydotool",
+      1,
+      {
+        "PreviousPackage" : [
+          "ydotool",
+          "1.0.4-8.fc44",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "zerofree",
+      1,
+      {
+        "PreviousPackage" : [
+          "zerofree",
+          "1.1.1-18.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "zfs-kmod-common",
+      1,
+      {
+        "PreviousPackage" : [
+          "zfs-kmod-common",
+          "2.4.5-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "zlib-ng",
+      1,
+      {
+        "PreviousPackage" : [
+          "zlib-ng",
+          "2.3.3-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "PackageKit-glib",
+      3,
+      {
+        "PreviousPackage" : [
+          "PackageKit-glib",
+          "1.4.1-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "PackageKit-glib",
+          "1.4.0-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "SDL3",
+      3,
+      {
+        "PreviousPackage" : [
+          "SDL3",
+          "3.4.22-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "SDL3",
+          "3.4.20-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "amd-gpu-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "amd-gpu-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "amd-gpu-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "amd-ucode-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "amd-ucode-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "amd-ucode-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "at-spi2-atk",
+      3,
+      {
+        "PreviousPackage" : [
+          "at-spi2-atk",
+          "2.62.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "at-spi2-atk",
+          "2.62.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "at-spi2-core",
+      3,
+      {
+        "PreviousPackage" : [
+          "at-spi2-core",
+          "2.62.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "at-spi2-core",
+          "2.62.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "atheros-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "atheros-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "atheros-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "atk",
+      3,
+      {
+        "PreviousPackage" : [
+          "atk",
+          "2.62.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "atk",
+          "2.62.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "audit",
+      3,
+      {
+        "PreviousPackage" : [
+          "audit",
+          "4.2.2-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "audit",
+          "4.2.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "audit-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "audit-libs",
+          "4.2.2-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "audit-libs",
+          "4.2.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "audit-rules",
+      3,
+      {
+        "PreviousPackage" : [
+          "audit-rules",
+          "4.2.2-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "audit-rules",
+          "4.2.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bind-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "bind-libs",
+          "32:9.18.51^git20261102.973d8646-43.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "bind-libs",
+          "32:9.18.51^git20261102.973d8646-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "bind-utils",
+      3,
+      {
+        "PreviousPackage" : [
+          "bind-utils",
+          "32:9.18.51^git20261102.973d8646-43.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "bind-utils",
+          "32:9.18.51^git20261102.973d8646-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "brcmfmac-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "brcmfmac-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "brcmfmac-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cirrus-audio-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "cirrus-audio-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "cirrus-audio-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "cryptsetup",
+      3,
+      {
+        "PreviousPackage" : [
+          "cryptsetup",
+          "2.8.9-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "cryptsetup",
+          "2.8.8-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "cryptsetup-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "cryptsetup-libs",
+          "2.8.9-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "cryptsetup-libs",
+          "2.8.8-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "curl",
+      3,
+      {
+        "PreviousPackage" : [
+          "curl",
+          "8.21.0-10.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "curl",
+          "8.21.0-9.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "distrobox",
+      3,
+      {
+        "PreviousPackage" : [
+          "distrobox",
+          "1.8.2.6-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "distrobox",
+          "1.8.2.5-100.ublue",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "dnf5",
+      3,
+      {
+        "PreviousPackage" : [
+          "dnf5",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "dnf5",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dnf5-plugins",
+      3,
+      {
+        "PreviousPackage" : [
+          "dnf5-plugins",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "dnf5-plugins",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dnf5daemon-server",
+      3,
+      {
+        "PreviousPackage" : [
+          "dnf5daemon-server",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "dnf5daemon-server",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "dnf5daemon-server-polkit",
+      3,
+      {
+        "PreviousPackage" : [
+          "dnf5daemon-server-polkit",
+          "5.4.9.0-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "dnf5daemon-server-polkit",
+          "5.4.8.0-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "dnsmasq",
+      3,
+      {
+        "PreviousPackage" : [
+          "dnsmasq",
+          "2.93-4.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "dnsmasq",
+          "2.93-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "fish",
+      3,
+      {
+        "PreviousPackage" : [
+          "fish",
+          "4.9.3-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "fish",
+          "4.6.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "flatpak",
+      3,
+      {
+        "PreviousPackage" : [
+          "flatpak",
+          "1.19.0^really1.18.6-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "flatpak",
+          "1.19.0^really1.18.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "flatpak-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "flatpak-libs",
+          "1.19.0^really1.18.6-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "flatpak-libs",
+          "1.19.0^really1.18.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "flatpak-selinux",
+      3,
+      {
+        "PreviousPackage" : [
+          "flatpak-selinux",
+          "1.19.0^really1.18.6-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "flatpak-selinux",
+          "1.19.0^really1.18.4-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "flatpak-session-helper",
+      3,
+      {
+        "PreviousPackage" : [
+          "flatpak-session-helper",
+          "1.19.0^really1.18.6-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "flatpak-session-helper",
+          "1.19.0^really1.18.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "fontconfig",
+      3,
+      {
+        "PreviousPackage" : [
+          "fontconfig",
+          "2.18.4-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "fontconfig",
+          "2.18.3-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "freerdp-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "freerdp-libs",
+          "2:3.34.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "freerdp-libs",
+          "2:3.33.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ghostscript",
+      3,
+      {
+        "PreviousPackage" : [
+          "ghostscript",
+          "10.07.1-4.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "ghostscript",
+          "10.07.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ghostscript-tools-fontutils",
+      3,
+      {
+        "PreviousPackage" : [
+          "ghostscript-tools-fontutils",
+          "10.07.1-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "ghostscript-tools-fontutils",
+          "10.07.1-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "ghostscript-tools-printing",
+      3,
+      {
+        "PreviousPackage" : [
+          "ghostscript-tools-printing",
+          "10.07.1-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "ghostscript-tools-printing",
+          "10.07.1-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "gjs",
+      3,
+      {
+        "PreviousPackage" : [
+          "gjs",
+          "1.90.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "gjs",
+          "1.90.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gnome-control-center",
+      3,
+      {
+        "PreviousPackage" : [
+          "gnome-control-center",
+          "51.2.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "gnome-control-center",
+          "51.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gnome-control-center-filesystem",
+      3,
+      {
+        "PreviousPackage" : [
+          "gnome-control-center-filesystem",
+          "51.2.1-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "gnome-control-center-filesystem",
+          "51.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "gnome-user-docs",
+      3,
+      {
+        "PreviousPackage" : [
+          "gnome-user-docs",
+          "51.2-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "gnome-user-docs",
+          "51.0-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "gnutls",
+      3,
+      {
+        "PreviousPackage" : [
+          "gnutls",
+          "3.8.14-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "gnutls",
+          "3.8.13-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gnutls-dane",
+      3,
+      {
+        "PreviousPackage" : [
+          "gnutls-dane",
+          "3.8.14-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "gnutls-dane",
+          "3.8.13-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gpgme",
+      3,
+      {
+        "PreviousPackage" : [
+          "gpgme",
+          "2.3.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "gpgme",
+          "2.0.1-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "gtk4",
+      3,
+      {
+        "PreviousPackage" : [
+          "gtk4",
+          "4.24.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "gtk4",
+          "4.24.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "hplip",
+      3,
+      {
+        "PreviousPackage" : [
+          "hplip",
+          "3.26.6-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "hplip",
+          "3.26.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "hplip-common",
+      3,
+      {
+        "PreviousPackage" : [
+          "hplip-common",
+          "3.26.6-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "hplip-common",
+          "3.26.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "hplip-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "hplip-libs",
+          "3.26.6-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "hplip-libs",
+          "3.26.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "hwloc-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "hwloc-libs",
+          "2.16.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "hwloc-libs",
+          "2.14.0-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ibus-m17n",
+      3,
+      {
+        "PreviousPackage" : [
+          "ibus-m17n",
+          "1.4.42-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "ibus-m17n",
+          "1.4.41-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "ibus-typing-booster",
+      3,
+      {
+        "PreviousPackage" : [
+          "ibus-typing-booster",
+          "2.31.6-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "ibus-typing-booster",
+          "2.31.3-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "ima-evm-utils-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "ima-evm-utils-libs",
+          "1.7-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "ima-evm-utils-libs",
+          "1.6.2-12.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "intel-audio-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "intel-audio-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "intel-audio-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "intel-gpu-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "intel-gpu-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "intel-gpu-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "intel-npu-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "intel-npu-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "intel-npu-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "intel-vsc-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "intel-vsc-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "intel-vsc-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "iwlbluetooth-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "iwlbluetooth-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "iwlbluetooth-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "iwlegacy-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "iwlegacy-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "iwlegacy-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "iwlwifi-dvm-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "iwlwifi-dvm-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "iwlwifi-dvm-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "iwlwifi-mld-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "iwlwifi-mld-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "iwlwifi-mld-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "iwlwifi-mvm-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "iwlwifi-mvm-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "iwlwifi-mvm-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "javascriptcoregtk4.1",
+      3,
+      {
+        "PreviousPackage" : [
+          "javascriptcoregtk4.1",
+          "2.54.3-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "javascriptcoregtk4.1",
+          "2.54.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "javascriptcoregtk6.0",
+      3,
+      {
+        "PreviousPackage" : [
+          "javascriptcoregtk6.0",
+          "2.54.3-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "javascriptcoregtk6.0",
+          "2.54.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel",
+          "7.2.11-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-core",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-core",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-core",
+          "7.2.11-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-devel-matched",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-devel-matched",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-devel-matched",
+          "7.2.11-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-modules",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-modules",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-modules",
+          "7.2.11-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-modules-core",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-modules-core",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-modules-core",
+          "7.2.11-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-modules-extra",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-modules-extra",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-modules-extra",
+          "7.2.11-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-tools",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-tools",
+          "7.3.8-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-tools",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kernel-tools-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "kernel-tools-libs",
+          "7.3.8-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kernel-tools-libs",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kmod-nvidia",
+      3,
+      {
+        "PreviousPackage" : [
+          "kmod-nvidia",
+          "3:620.85.02-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kmod-nvidia",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kmod-zfs",
+      3,
+      {
+        "PreviousPackage" : [
+          "kmod-zfs",
+          "2.4.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kmod-zfs",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kmscon",
+      3,
+      {
+        "PreviousPackage" : [
+          "kmscon",
+          "10.1.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kmscon",
+          "10.1.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "kmscon-freetype",
+      3,
+      {
+        "PreviousPackage" : [
+          "kmscon-freetype",
+          "10.1.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "kmscon-freetype",
+          "10.1.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "krb5-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "krb5-libs",
+          "1.22.3-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "krb5-libs",
+          "1.22.2-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "krb5-pkinit",
+      3,
+      {
+        "PreviousPackage" : [
+          "krb5-pkinit",
+          "1.22.3-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "krb5-pkinit",
+          "1.22.2-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "krb5-workstation",
+      3,
+      {
+        "PreviousPackage" : [
+          "krb5-workstation",
+          "1.22.3-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "krb5-workstation",
+          "1.22.2-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcap-ng",
+      3,
+      {
+        "PreviousPackage" : [
+          "libcap-ng",
+          "1.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libcap-ng",
+          "0.9.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcap-ng-python3",
+      3,
+      {
+        "PreviousPackage" : [
+          "libcap-ng-python3",
+          "1.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libcap-ng-python3",
+          "0.9.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcue",
+      3,
+      {
+        "PreviousPackage" : [
+          "libcue",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libcue",
+          "2.4.2-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcupsfilters",
+      3,
+      {
+        "PreviousPackage" : [
+          "libcupsfilters",
+          "1:2.2.1^20261125.c13d9e8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libcupsfilters",
+          "1:2.2.1-8.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libcurl",
+      3,
+      {
+        "PreviousPackage" : [
+          "libcurl",
+          "8.21.0-10.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libcurl",
+          "8.21.0-9.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libdav1d",
+      3,
+      {
+        "PreviousPackage" : [
+          "libdav1d",
+          "1.5.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libdav1d",
+          "1.5.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libdnf5",
+      3,
+      {
+        "PreviousPackage" : [
+          "libdnf5",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libdnf5",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libdnf5-cli",
+      3,
+      {
+        "PreviousPackage" : [
+          "libdnf5-cli",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libdnf5-cli",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libdnf5-plugin-appstream",
+      3,
+      {
+        "PreviousPackage" : [
+          "libdnf5-plugin-appstream",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libdnf5-plugin-appstream",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libdnf5-plugin-expired-pgp-keys",
+      3,
+      {
+        "PreviousPackage" : [
+          "libdnf5-plugin-expired-pgp-keys",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libdnf5-plugin-expired-pgp-keys",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libdnf5-plugin-systemd-inhibit",
+      3,
+      {
+        "PreviousPackage" : [
+          "libdnf5-plugin-systemd-inhibit",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libdnf5-plugin-systemd-inhibit",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libertas-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "libertas-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "libertas-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "libgs",
+      3,
+      {
+        "PreviousPackage" : [
+          "libgs",
+          "10.07.1-4.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libgs",
+          "10.07.1-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libgsf",
+      3,
+      {
+        "PreviousPackage" : [
+          "libgsf",
+          "1.14.61-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libgsf",
+          "1.14.60-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libgtop2",
+      3,
+      {
+        "PreviousPackage" : [
+          "libgtop2",
+          "2.41.4-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libgtop2",
+          "2.41.3-13.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libjxl",
+      3,
+      {
+        "PreviousPackage" : [
+          "libjxl",
+          "1:0.11.2-3.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libjxl",
+          "1:0.11.2-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libkadm5",
+      3,
+      {
+        "PreviousPackage" : [
+          "libkadm5",
+          "1.22.3-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libkadm5",
+          "1.22.2-11.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libnvidia-fbc",
+      3,
+      {
+        "PreviousPackage" : [
+          "libnvidia-fbc",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libnvidia-fbc",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libnvpair3",
+      3,
+      {
+        "PreviousPackage" : [
+          "libnvpair3",
+          "2.4.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libnvpair3",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libpcap",
+      3,
+      {
+        "PreviousPackage" : [
+          "libpcap",
+          "14:1.11.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libpcap",
+          "14:1.10.7-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "librepo",
+      3,
+      {
+        "PreviousPackage" : [
+          "librepo",
+          "1.22.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "librepo",
+          "1.22.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "librsvg2",
+      3,
+      {
+        "PreviousPackage" : [
+          "librsvg2",
+          "2.63.4-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "librsvg2",
+          "2.63.2-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libsane-hpaio",
+      3,
+      {
+        "PreviousPackage" : [
+          "libsane-hpaio",
+          "3.26.6-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libsane-hpaio",
+          "3.26.6-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libshaderc",
+      3,
+      {
+        "PreviousPackage" : [
+          "libshaderc",
+          "2026.4-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libshaderc",
+          "2026.2-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libstemmer",
+      3,
+      {
+        "PreviousPackage" : [
+          "libstemmer",
+          "3.2.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libstemmer",
+          "3.1.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libtirpc",
+      3,
+      {
+        "PreviousPackage" : [
+          "libtirpc",
+          "1.3.8-0.rc1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libtirpc",
+          "1.3.8-0.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libuutil3",
+      3,
+      {
+        "PreviousPackage" : [
+          "libuutil3",
+          "2.4.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libuutil3",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libwacom",
+      3,
+      {
+        "PreviousPackage" : [
+          "libwacom",
+          "2.20.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libwacom",
+          "2.19.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libwacom-data",
+      3,
+      {
+        "PreviousPackage" : [
+          "libwacom-data",
+          "2.20.1-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "libwacom-data",
+          "2.19.0-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "libwinpr",
+      3,
+      {
+        "PreviousPackage" : [
+          "libwinpr",
+          "2:3.34.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libwinpr",
+          "2:3.33.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libzfs7",
+      3,
+      {
+        "PreviousPackage" : [
+          "libzfs7",
+          "2.4.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libzfs7",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libzpool7",
+      3,
+      {
+        "PreviousPackage" : [
+          "libzpool7",
+          "2.4.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libzpool7",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libzstd",
+      3,
+      {
+        "PreviousPackage" : [
+          "libzstd",
+          "1.6.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libzstd",
+          "1.5.7-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "libzstd-devel",
+      3,
+      {
+        "PreviousPackage" : [
+          "libzstd-devel",
+          "1.6.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "libzstd-devel",
+          "1.5.7-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "linux-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "linux-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "linux-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "linux-firmware-whence",
+      3,
+      {
+        "PreviousPackage" : [
+          "linux-firmware-whence",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "linux-firmware-whence",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "llvm-filesystem",
+      3,
+      {
+        "PreviousPackage" : [
+          "llvm-filesystem",
+          "23.1.6-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "llvm-filesystem",
+          "23.1.5-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "llvm-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "llvm-libs",
+          "23.1.6-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "llvm-libs",
+          "23.1.5-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "m17n-db",
+      3,
+      {
+        "PreviousPackage" : [
+          "m17n-db",
+          "1.8.20-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "m17n-db",
+          "1.8.18-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "mdadm",
+      3,
+      {
+        "PreviousPackage" : [
+          "mdadm",
+          "4.6-3.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mdadm",
+          "4.6-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mesa-dri-drivers",
+      3,
+      {
+        "PreviousPackage" : [
+          "mesa-dri-drivers",
+          "1:26.2.8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mesa-dri-drivers",
+          "1:26.2.7-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mesa-filesystem",
+      3,
+      {
+        "PreviousPackage" : [
+          "mesa-filesystem",
+          "1:26.2.8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mesa-filesystem",
+          "1:26.2.7-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mesa-libEGL",
+      3,
+      {
+        "PreviousPackage" : [
+          "mesa-libEGL",
+          "1:26.2.8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mesa-libEGL",
+          "1:26.2.7-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mesa-libGL",
+      3,
+      {
+        "PreviousPackage" : [
+          "mesa-libGL",
+          "1:26.2.8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mesa-libGL",
+          "1:26.2.7-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mesa-libgbm",
+      3,
+      {
+        "PreviousPackage" : [
+          "mesa-libgbm",
+          "1:26.2.8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mesa-libgbm",
+          "1:26.2.7-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mesa-vulkan-drivers",
+      3,
+      {
+        "PreviousPackage" : [
+          "mesa-vulkan-drivers",
+          "1:26.2.8-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "mesa-vulkan-drivers",
+          "1:26.2.7-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "mt7xxx-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "mt7xxx-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "mt7xxx-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "nspr",
+      3,
+      {
+        "PreviousPackage" : [
+          "nspr",
+          "4.41.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nspr",
+          "4.39.0-10.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nss",
+      3,
+      {
+        "PreviousPackage" : [
+          "nss",
+          "3.134.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nss",
+          "3.133.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nss-softokn",
+      3,
+      {
+        "PreviousPackage" : [
+          "nss-softokn",
+          "3.134.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nss-softokn",
+          "3.133.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nss-softokn-freebl",
+      3,
+      {
+        "PreviousPackage" : [
+          "nss-softokn-freebl",
+          "3.134.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nss-softokn-freebl",
+          "3.133.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nss-sysinit",
+      3,
+      {
+        "PreviousPackage" : [
+          "nss-sysinit",
+          "3.134.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nss-sysinit",
+          "3.133.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nss-util",
+      3,
+      {
+        "PreviousPackage" : [
+          "nss-util",
+          "3.134.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nss-util",
+          "3.133.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-driver",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-driver",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-driver",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-driver-common",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-driver-common",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-driver-common",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-driver-cuda",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-driver-cuda",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-driver-cuda",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-driver-cuda-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-driver-cuda-libs",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-driver-cuda-libs",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-driver-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-driver-libs",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-driver-libs",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-gpu-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-gpu-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "nvidia-gpu-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "nvidia-kmod-common",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-kmod-common",
+          "3:620.85.02-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "nvidia-kmod-common",
+          "3:620.73.04-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "nvidia-libXNVCtrl",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-libXNVCtrl",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-libXNVCtrl",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-modprobe",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-modprobe",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-modprobe",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-persistenced",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-persistenced",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-persistenced",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-settings",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-settings",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-settings",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nvidia-xconfig",
+      3,
+      {
+        "PreviousPackage" : [
+          "nvidia-xconfig",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "nvidia-xconfig",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "nxpwireless-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "nxpwireless-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "nxpwireless-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "oo7-daemon",
+      3,
+      {
+        "PreviousPackage" : [
+          "oo7-daemon",
+          "0.7.3-4.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "oo7-daemon",
+          "0.7.0~beta^1.e91b98a-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "oo7-portal",
+      3,
+      {
+        "PreviousPackage" : [
+          "oo7-portal",
+          "0.7.3-4.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "oo7-portal",
+          "0.7.0~beta^1.e91b98a-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "open-vm-tools",
+      3,
+      {
+        "PreviousPackage" : [
+          "open-vm-tools",
+          "13.1.10-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "open-vm-tools",
+          "13.1.0-9.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "open-vm-tools-desktop",
+      3,
+      {
+        "PreviousPackage" : [
+          "open-vm-tools-desktop",
+          "13.1.10-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "open-vm-tools-desktop",
+          "13.1.0-9.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "openssh",
+      3,
+      {
+        "PreviousPackage" : [
+          "openssh",
+          "10.6p1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "openssh",
+          "10.5p1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "openssh-askpass",
+      3,
+      {
+        "PreviousPackage" : [
+          "openssh-askpass",
+          "10.6p1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "openssh-askpass",
+          "10.5p1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "openssh-clients",
+      3,
+      {
+        "PreviousPackage" : [
+          "openssh-clients",
+          "10.6p1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "openssh-clients",
+          "10.5p1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "openssh-server",
+      3,
+      {
+        "PreviousPackage" : [
+          "openssh-server",
+          "10.6p1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "openssh-server",
+          "10.5p1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "openvpn",
+      3,
+      {
+        "PreviousPackage" : [
+          "openvpn",
+          "2.7.10-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "openvpn",
+          "2.7.9-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "orca",
+      3,
+      {
+        "PreviousPackage" : [
+          "orca",
+          "51.2-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "orca",
+          "51.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "pam_oo7",
+      3,
+      {
+        "PreviousPackage" : [
+          "pam_oo7",
+          "0.7.3-4.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pam_oo7",
+          "0.7.0~beta^1.e91b98a-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "perl-libnet",
+      3,
+      {
+        "PreviousPackage" : [
+          "perl-libnet",
+          "3.17-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "perl-libnet",
+          "3.16-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "pipewire",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-alsa",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-alsa",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-alsa",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-config-raop",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-config-raop",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-config-raop",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-gstreamer",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-gstreamer",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-gstreamer",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-jack-audio-connection-kit",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-jack-audio-connection-kit",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-jack-audio-connection-kit",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-jack-audio-connection-kit-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-jack-audio-connection-kit-libs",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-jack-audio-connection-kit-libs",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-libs",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-libs",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-plugin-libcamera",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-plugin-libcamera",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-plugin-libcamera",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-pulseaudio",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-pulseaudio",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-pulseaudio",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "pipewire-utils",
+      3,
+      {
+        "PreviousPackage" : [
+          "pipewire-utils",
+          "1.6.12-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "pipewire-utils",
+          "1.6.11-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "podman",
+      3,
+      {
+        "PreviousPackage" : [
+          "podman",
+          "5:6.2.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "podman",
+          "5:6.2.0-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-audit",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-audit",
+          "4.2.2-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "python3-audit",
+          "4.2.1-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-libdnf5",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-libdnf5",
+          "5.4.9.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "python3-libdnf5",
+          "5.4.8.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-perf",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-perf",
+          "7.3.7-300.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "python3-perf",
+          "7.3.4-300.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-pillow",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-pillow",
+          "12.3.0-8.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "python3-pillow",
+          "12.3.0-7.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-pydantic",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-pydantic",
+          "2.13.5-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "python3-pydantic",
+          "2.13.5-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-pydantic+email",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-pydantic+email",
+          "2.13.5-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "python3-pydantic+email",
+          "2.13.5-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "python3-pydantic-core",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-pydantic-core",
+          "2.46.5-8.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "python3-pydantic-core",
+          "2.46.5-7.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "python3-pyzfs",
+      3,
+      {
+        "PreviousPackage" : [
+          "python3-pyzfs",
+          "2.4.5-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "python3-pyzfs",
+          "2.4.4-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "qcom-wwan-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "qcom-wwan-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "qcom-wwan-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "realtek-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "realtek-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "realtek-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "redhat-systemd-presets",
+      3,
+      {
+        "PreviousPackage" : [
+          "redhat-systemd-presets",
+          "102-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "redhat-systemd-presets",
+          "102-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "redhat-systemd-presets-common",
+      3,
+      {
+        "PreviousPackage" : [
+          "redhat-systemd-presets-common",
+          "102-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "redhat-systemd-presets-common",
+          "102-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "redhat-systemd-presets-desktop",
+      3,
+      {
+        "PreviousPackage" : [
+          "redhat-systemd-presets-desktop",
+          "102-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "redhat-systemd-presets-desktop",
+          "102-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "redhat-systemd-presets-desktop-atomic",
+      3,
+      {
+        "PreviousPackage" : [
+          "redhat-systemd-presets-desktop-atomic",
+          "102-4.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "redhat-systemd-presets-desktop-atomic",
+          "102-3.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "rpm-sequoia",
+      3,
+      {
+        "PreviousPackage" : [
+          "rpm-sequoia",
+          "1.10.3-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "rpm-sequoia",
+          "1.10.3-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "selinux-policy",
+      3,
+      {
+        "PreviousPackage" : [
+          "selinux-policy",
+          "45.28-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "selinux-policy",
+          "45.24-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "selinux-policy-targeted",
+      3,
+      {
+        "PreviousPackage" : [
+          "selinux-policy-targeted",
+          "45.28-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "selinux-policy-targeted",
+          "45.24-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "spirv-tools-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "spirv-tools-libs",
+          "2026.4-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "spirv-tools-libs",
+          "2026.2-3.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "sso-mib-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "sso-mib-libs",
+          "0.11.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "sso-mib-libs",
+          "0.9.0-4.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-container",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-container",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-container",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-import-keys",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-import-keys",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-import-keys",
+          "262.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "systemd-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-libs",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-libs",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-networkd",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-networkd",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-networkd",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-oomd-defaults",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-oomd-defaults",
+          "262.2-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "systemd-oomd-defaults",
+          "262.1-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "systemd-pam",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-pam",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-pam",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-resolved",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-resolved",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-resolved",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-shared",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-shared",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-shared",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-sysusers",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-sysusers",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-sysusers",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "systemd-udev",
+      3,
+      {
+        "PreviousPackage" : [
+          "systemd-udev",
+          "262.2-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "systemd-udev",
+          "262.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tailscale",
+      3,
+      {
+        "PreviousPackage" : [
+          "tailscale",
+          "1.106.4-1",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "tailscale",
+          "1.104.7-1",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tcpdump",
+      3,
+      {
+        "PreviousPackage" : [
+          "tcpdump",
+          "14:4.99.7-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "tcpdump",
+          "14:4.99.6-5.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tesseract-common",
+      3,
+      {
+        "PreviousPackage" : [
+          "tesseract-common",
+          "5.5.5-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "tesseract-common",
+          "5.5.4-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "tesseract-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "tesseract-libs",
+          "5.5.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "tesseract-libs",
+          "5.5.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tiwilink-firmware",
+      3,
+      {
+        "PreviousPackage" : [
+          "tiwilink-firmware",
+          "20261124-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "tiwilink-firmware",
+          "20261019-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "toolbox",
+      3,
+      {
+        "PreviousPackage" : [
+          "toolbox",
+          "0.4-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "toolbox",
+          "0.3-7.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tpm2-tss",
+      3,
+      {
+        "PreviousPackage" : [
+          "tpm2-tss",
+          "4.2.3-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "tpm2-tss",
+          "4.2.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tpm2-tss-fapi",
+      3,
+      {
+        "PreviousPackage" : [
+          "tpm2-tss-fapi",
+          "4.2.3-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "tpm2-tss-fapi",
+          "4.2.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "tuned",
+      3,
+      {
+        "PreviousPackage" : [
+          "tuned",
+          "2.29.0-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "tuned",
+          "2.28.0-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "tuned-ppd",
+      3,
+      {
+        "PreviousPackage" : [
+          "tuned-ppd",
+          "2.29.0-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "tuned-ppd",
+          "2.28.0-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "uresourced",
+      3,
+      {
+        "PreviousPackage" : [
+          "uresourced",
+          "0.5.6-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "uresourced",
+          "0.5.4-6.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "uupd",
+      3,
+      {
+        "PreviousPackage" : [
+          "uupd",
+          "1.5.9-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "uupd",
+          "1.5.7-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "vim-common",
+      3,
+      {
+        "PreviousPackage" : [
+          "vim-common",
+          "2:9.2.1302-3.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "vim-common",
+          "2:9.2.1302-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "vim-data",
+      3,
+      {
+        "PreviousPackage" : [
+          "vim-data",
+          "2:9.2.1302-3.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "vim-data",
+          "2:9.2.1302-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "vim-enhanced",
+      3,
+      {
+        "PreviousPackage" : [
+          "vim-enhanced",
+          "2:9.2.1302-3.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "vim-enhanced",
+          "2:9.2.1302-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "vim-filesystem",
+      3,
+      {
+        "PreviousPackage" : [
+          "vim-filesystem",
+          "2:9.2.1302-3.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "vim-filesystem",
+          "2:9.2.1302-2.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "vim-minimal",
+      3,
+      {
+        "PreviousPackage" : [
+          "vim-minimal",
+          "2:9.2.1302-3.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "vim-minimal",
+          "2:9.2.1302-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "vulkan-loader",
+      3,
+      {
+        "PreviousPackage" : [
+          "vulkan-loader",
+          "1.4.363.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "vulkan-loader",
+          "1.4.350.0-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "vvdec-libs",
+      3,
+      {
+        "PreviousPackage" : [
+          "vvdec-libs",
+          "3.3.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "vvdec-libs",
+          "3.2.1-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "webkit2gtk4.1",
+      3,
+      {
+        "PreviousPackage" : [
+          "webkit2gtk4.1",
+          "2.54.3-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "webkit2gtk4.1",
+          "2.54.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "webkitgtk6.0",
+      3,
+      {
+        "PreviousPackage" : [
+          "webkitgtk6.0",
+          "2.54.3-2.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "webkitgtk6.0",
+          "2.54.2-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "wpa_supplicant",
+      3,
+      {
+        "PreviousPackage" : [
+          "wpa_supplicant",
+          "1:2.12.1-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "wpa_supplicant",
+          "1:2.11-13.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xdg-terminal-exec",
+      3,
+      {
+        "PreviousPackage" : [
+          "xdg-terminal-exec",
+          "0.14.4-1.fc45",
+          "noarch"
+        ],
+        "NewPackage" : [
+          "xdg-terminal-exec",
+          "0.14.3-1.fc45",
+          "noarch"
+        ]
+      }
+    ],
+    [
+      "xorg-x11-nvidia",
+      3,
+      {
+        "PreviousPackage" : [
+          "xorg-x11-nvidia",
+          "3:620.85.02-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "xorg-x11-nvidia",
+          "3:620.73.04-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "xxd",
+      3,
+      {
+        "PreviousPackage" : [
+          "xxd",
+          "2:9.2.1302-3.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "xxd",
+          "2:9.2.1302-2.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "zfs",
+      3,
+      {
+        "PreviousPackage" : [
+          "zfs",
+          "2.4.5-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "zfs",
+          "2.4.4-1.fc45",
+          "x86_64"
+        ]
+      }
+    ],
+    [
+      "zstd",
+      3,
+      {
+        "PreviousPackage" : [
+          "zstd",
+          "1.6.0-1.fc45",
+          "x86_64"
+        ],
+        "NewPackage" : [
+          "zstd",
+          "1.5.7-6.fc45",
+          "x86_64"
+        ]
+      }
+    ]
+  ],
+  "advisories" : []
+}

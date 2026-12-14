@@ -1,0 +1,1304 @@
+diff -ruN b/src/app/mod.rs a/src/app/mod.rs
+--- b/src/app/mod.rs	2026-12-15 03:12:58.386846780 +0530
++++ a/src/app/mod.rs	2026-12-15 03:12:58.382734697 +0530
+@@ -4,10 +4,12 @@
+ use relm4::gtk::{self, glib};
+ use relm4::{Component, ComponentParts, ComponentSender};
+ 
++use crate::entities::catalog::{self, Item, Section};
+ use crate::entities::deployment::{self, Role, Status};
+ use crate::entities::disk_usage::{self, Usage};
+ use crate::entities::package_change::{self, PackageChange};
+-use crate::features::{delete_deployment, pin_deployment, restart, rollback};
++use crate::features::{delete_deployment, pin_deployment, remove_item, restart, rollback};
++use crate::pages::catalog::{CatalogPage, CatalogState};
+ use crate::pages::changes::{ChangesPage, DiffState};
+ use crate::pages::deployment_detail::{self, DetailPage};
+ use crate::pages::deployments::DeploymentsPage;
+@@ -38,6 +40,7 @@
+     working: bool,
+     reboot_into: Option<String>,
+     announce_refresh: bool,
++    catalog: HashMap<Section, Option<Result<catalog::api::Loaded, String>>>,
+ }
+ 
+ #[derive(Debug)]
+@@ -46,6 +49,7 @@
+     Unpin(String),
+     Rollback(String),
+     Delete(String),
++    Remove(String, Section),
+     Restart,
+ }
+ 
+@@ -64,6 +68,10 @@
+     Rollback,
+     AskDelete(usize),
+     Delete(usize),
++    LoadCatalog(Section),
++    CatalogLoaded(Section, Result<catalog::api::Loaded, String>),
++    AskRemove(Item),
++    Remove(Item),
+     Done(Action, Result<(), String>),
+     AskReboot,
+     Reboot,
+@@ -85,6 +93,7 @@
+     detail: DetailPage,
+     changes: ChangesPage,
+     storage: StoragePage,
++    catalog: CatalogPage,
+ }
+ 
+ fn err(r: Result<(), Error>) -> Result<(), String> {
+@@ -133,6 +142,11 @@
+         let s = sender.input_sender().clone();
+         let changes = ChangesPage::new(move |from, to| s.emit(Msg::Compare(from, to)));
+         let storage = StoragePage::new();
++        let (s, r) = (sender.input_sender().clone(), sender.input_sender().clone());
++        let catalog = CatalogPage::new(
++            move |item| s.emit(Msg::AskRemove(item)),
++            move |section| r.emit(Msg::LoadCatalog(section)),
++        );
+ 
+         let stack = gtk::Stack::builder()
+             .transition_type(gtk::StackTransitionType::Crossfade)
+@@ -143,6 +157,7 @@
+         stack.add_named(&detail.root, Some("detail"));
+         stack.add_named(&changes.root, Some("changes"));
+         stack.add_named(&storage.root, Some("storage"));
++        stack.add_named(&catalog.root, Some("catalog"));
+ 
+         let s = sender.input_sender().clone();
+         let sidebar = Sidebar::new(move |e| {
+@@ -252,6 +267,9 @@
+                 .drop_on_shutdown()
+         });
+         sender.input(Msg::Refresh);
++        for section in Section::ALL {
++            sender.input(Msg::LoadCatalog(section));
++        }
+ 
+         let model = App {
+             status: None,
+@@ -266,6 +284,7 @@
+             working: false,
+             reboot_into: None,
+             announce_refresh: false,
++            catalog: HashMap::new(),
+         };
+         let widgets = Widgets {
+             window,
+@@ -280,6 +299,7 @@
+             detail,
+             changes,
+             storage,
++            catalog,
+         };
+         ComponentParts { model, widgets }
+     }
+@@ -318,6 +338,9 @@
+                 }
+                 if std::mem::take(&mut self.reload_again) {
+                     sender.input(Msg::Refresh);
++                    for section in Section::ALL {
++                        sender.input(Msg::LoadCatalog(section));
++                    }
+                 }
+                 self.render_data(w);
+             }
+@@ -332,6 +355,10 @@
+                     NavItem::Deployments => "deployments",
+                     NavItem::Changes => "changes",
+                     NavItem::Storage => "storage",
++                    NavItem::Catalog(section) => {
++                        w.catalog.show(section);
++                        "catalog"
++                    }
+                 });
+             }
+             Msg::OpenDetail(i) => {
+@@ -363,6 +390,9 @@
+             Msg::ManualRefresh => {
+                 self.announce_refresh = true;
+                 sender.input(Msg::Refresh);
++                for section in Section::ALL {
++                    sender.input(Msg::LoadCatalog(section));
++                }
+             }
+             Msg::AskPin(i, pinned) => {
+                 if let Some(d) = self.status.as_ref().and_then(|s| s.deployments.get(i)) {
+@@ -439,12 +469,56 @@
+                     )
+                 });
+             }
++            Msg::LoadCatalog(section) => {
++                self.catalog.insert(section, None);
++                self.render_catalog(w, section);
++                sender.oneshot_command(async move {
++                    Msg::CatalogLoaded(
++                        section,
++                        catalog::api::load(section).await.map_err(|e| e.to_string()),
++                    )
++                });
++            }
++            Msg::CatalogLoaded(section, result) => {
++                self.catalog.insert(section, Some(result));
++                self.render_catalog(w, section);
++            }
++            Msg::AskRemove(item) => {
++                let s = sender.input_sender().clone();
++                let it = item.clone();
++                remove_item::confirm(&w.window, &item, move || s.emit(Msg::Remove(it.clone())));
++            }
++            Msg::Remove(item) => {
++                let Some(target) = item.remove.clone() else {
++                    return;
++                };
++                let section = match &target {
++                    catalog::Remove::Flatpak { .. } => Section::Apps,
++                    catalog::Remove::Brew { .. } => Section::Tools,
++                    catalog::Remove::PodmanImage(_) | catalog::Remove::DockerImage(_) => {
++                        Section::Images
++                    }
++                    _ => Section::Containers,
++                };
++                toast(w, &format!("Removing {}", item.name));
++                let name = item.name.clone();
++                sender.oneshot_command(async move {
++                    Msg::Done(
++                        Action::Remove(name, section),
++                        err(remove_item::remove(target).await),
++                    )
++                });
++            }
+             Msg::Done(action, result) => {
+                 self.working = false;
+                 match (&action, result) {
+                     (Action::Pin(v), Ok(())) => toast(w, &format!("{v} pinned")),
+                     (Action::Unpin(v), Ok(())) => toast(w, &format!("{v} unpinned")),
+                     (Action::Delete(v), Ok(())) => toast(w, &format!("{v} deleted")),
++                    (Action::Remove(n, section), Ok(())) => {
++                        toast(w, &format!("{n} removed"));
++                        sender.input(Msg::LoadCatalog(*section));
++                    }
+                     (Action::Restart, Ok(())) => {}
+                     (Action::Rollback(v), Ok(())) => {
+                         let s = sender.input_sender().clone();
+@@ -459,16 +533,21 @@
+                             Action::Unpin(_) => "Unpin",
+                             Action::Rollback(_) => "Rollback",
+                             Action::Delete(_) => "Delete",
++                            Action::Remove(..) => "Remove",
+                             Action::Restart => "Restart",
+                         };
+                         toast(w, &format!("{what} failed: {e}"));
+                     }
+                 }
+                 sender.input(Msg::Refresh);
++                for section in Section::ALL {
++                    sender.input(Msg::LoadCatalog(section));
++                }
+                 self.render_data(w);
+             }
+             Msg::FocusSearch => match self.nav {
+                 NavItem::Changes => w.changes.focus_search(),
++                NavItem::Catalog(section) => w.catalog.focus_search(section),
+                 _ => {
+                     sender.input(Msg::Nav(NavItem::Deployments));
+                     w.deployments.focus_search();
+@@ -658,6 +737,20 @@
+         );
+     }
+ 
++    fn render_catalog(&self, w: &Widgets, section: Section) {
++        let state = match self.catalog.get(&section) {
++            Some(Some(Ok(l))) => CatalogState::Ready(&l.items, &l.notes),
++            Some(Some(Err(e))) => CatalogState::Failed(e),
++            _ => CatalogState::Loading,
++        };
++        let count = match &state {
++            CatalogState::Ready(items, _) => Some(items.len().to_string()),
++            _ => None,
++        };
++        w.catalog.render(section, state);
++        w.sidebar.set_count(NavItem::Catalog(section), count);
++    }
++
+     fn render_data(&self, w: &Widgets) {
+         self.render_chrome(w);
+         let Some(s) = &self.status else { return };
+diff -ruN b/src/entities/catalog/api.rs a/src/entities/catalog/api.rs
+--- b/src/entities/catalog/api.rs	1970-01-01 05:30:00.000000000 +0530
++++ a/src/entities/catalog/api.rs	2026-12-15 03:12:58.381089618 +0530
+@@ -0,0 +1,118 @@
++use std::collections::HashMap;
++
++use super::model::{self, Item, Section};
++use crate::shared::api::{Error, Result, host};
++
++#[derive(Debug)]
++pub struct Loaded {
++    pub items: Vec<Item>,
++    pub notes: Vec<String>,
++}
++
++async fn output(program: &str, args: &[&str]) -> Result<String> {
++    let mut cmd = host::command(program);
++    cmd.args(args);
++    host::run(cmd).await
++}
++
++fn current_container() -> Option<String> {
++    let env = std::fs::read_to_string("/run/.containerenv").ok()?;
++    env.lines()
++        .find_map(|l| l.strip_prefix("name="))
++        .map(|n| n.trim_matches('"').to_string())
++}
++
++async fn brew_sizes() -> HashMap<String, u64> {
++    let Ok(out) = output(
++        "sh",
++        &[
++            "-c",
++            "du -sk \"$(brew --cellar)\"/* \"$(brew --caskroom)\"/* 2>/dev/null",
++        ],
++    )
++    .await
++    else {
++        return HashMap::new();
++    };
++    out.lines()
++        .filter_map(|l| {
++            let (kb, path) = l.split_once('\t')?;
++            let name = path.rsplit('/').next()?.to_string();
++            Some((name, kb.trim().parse::<u64>().ok()? * 1024))
++        })
++        .collect()
++}
++
++pub async fn load(section: Section) -> Result<Loaded> {
++    let mut notes = Vec::new();
++    let mut items = Vec::new();
++    match section {
++        Section::BuiltIn => {
++            let out = output(
++                "rpm",
++                &[
++                    "-qa",
++                    "--qf",
++                    "%{NAME}\\t%{VERSION}-%{RELEASE}\\t%{SIZE}\\t%{SUMMARY}\\n",
++                ],
++            )
++            .await?;
++            items = model::parse_rpm(&out);
++        }
++        Section::Apps => {
++            let out = output(
++                "flatpak",
++                &[
++                    "list",
++                    "--app",
++                    "--columns=name,application,version,size,installation,origin,description",
++                ],
++            )
++            .await?;
++            items = model::parse_flatpak(&out);
++        }
++        Section::Tools => {
++            let (info, sizes) = tokio::join!(
++                output("brew", &["info", "--json=v2", "--installed"]),
++                brew_sizes()
++            );
++            items = model::parse_brew(&info?)?;
++            for i in &mut items {
++                i.size = sizes.get(&i.name).copied();
++            }
++        }
++        Section::Containers => {
++            let current = current_container();
++            let (podman, docker) = tokio::join!(
++                output("podman", &["ps", "-a", "--format", "json"]),
++                output("docker", &["ps", "-a", "--format", "{{json .}}"]),
++            );
++            match podman {
++                Ok(j) => items.extend(model::parse_podman_containers(&j, current.as_deref())?),
++                Err(_) => notes.push("Podman is not available".into()),
++            }
++            match docker {
++                Ok(j) => items.extend(model::parse_docker_containers(&j)?),
++                Err(_) => notes.push("Docker is not available".into()),
++            }
++        }
++        Section::Images => {
++            let (podman, docker) = tokio::join!(
++                output("podman", &["images", "--format", "json"]),
++                output("docker", &["images", "--format", "{{json .}}"]),
++            );
++            match podman {
++                Ok(j) => items.extend(model::parse_podman_images(&j)?),
++                Err(_) => notes.push("Podman is not available".into()),
++            }
++            match docker {
++                Ok(j) => items.extend(model::parse_docker_images(&j)?),
++                Err(_) => notes.push("Docker is not available".into()),
++            }
++        }
++    }
++    if items.is_empty() && notes.len() == 2 {
++        return Err(Error::Failed(notes.join(", ")));
++    }
++    Ok(Loaded { items, notes })
++}
+diff -ruN b/src/entities/catalog/model.rs a/src/entities/catalog/model.rs
+--- b/src/entities/catalog/model.rs	1970-01-01 05:30:00.000000000 +0530
++++ a/src/entities/catalog/model.rs	2026-12-15 03:12:58.381191114 +0530
+@@ -0,0 +1,377 @@
++use serde::Deserialize;
++
++use crate::shared::lib::format::parse_size;
++
++#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
++pub enum Section {
++    BuiltIn,
++    Apps,
++    Tools,
++    Containers,
++    Images,
++}
++
++impl Section {
++    pub const ALL: [Section; 5] = [
++        Section::BuiltIn,
++        Section::Apps,
++        Section::Tools,
++        Section::Containers,
++        Section::Images,
++    ];
++
++    pub fn title(self) -> &'static str {
++        match self {
++            Section::BuiltIn => "Built in",
++            Section::Apps => "Apps",
++            Section::Tools => "Terminal tools",
++            Section::Containers => "Containers",
++            Section::Images => "Images",
++        }
++    }
++
++    pub fn subtitle(self) -> &'static str {
++        match self {
++            Section::BuiltIn => "Packages inside the system image, including DX tools",
++            Section::Apps => "Flatpak apps",
++            Section::Tools => "Homebrew formulae and casks",
++            Section::Containers => "Distrobox, Podman and Docker containers",
++            Section::Images => "Podman and Docker images",
++        }
++    }
++
++    pub fn icon(self) -> &'static str {
++        match self {
++            Section::BuiltIn => "computer-symbolic",
++            Section::Apps => "view-app-grid-symbolic",
++            Section::Tools => "utilities-terminal-symbolic",
++            Section::Containers => "package-x-generic-symbolic",
++            Section::Images => "drive-optical-symbolic",
++        }
++    }
++}
++
++#[derive(Debug, Clone)]
++pub enum Remove {
++    Flatpak { app: String, system: bool },
++    Brew { name: String, cask: bool },
++    Distrobox(String),
++    PodmanContainer(String),
++    DockerContainer(String),
++    PodmanImage(String),
++    DockerImage(String),
++}
++
++#[derive(Debug, Clone, Default)]
++pub struct Item {
++    pub name: String,
++    pub description: String,
++    pub source: String,
++    pub version: String,
++    pub size: Option<u64>,
++    pub state: String,
++    pub remove: Option<Remove>,
++    pub protected: Option<&'static str>,
++}
++
++pub fn parse_rpm(text: &str) -> Vec<Item> {
++    let mut items: Vec<Item> = text
++        .lines()
++        .filter_map(|l| {
++            let mut f = l.splitn(4, '\t');
++            Some(Item {
++                name: f.next()?.to_string(),
++                version: f.next()?.to_string(),
++                size: f.next()?.parse().ok(),
++                description: f.next().unwrap_or_default().to_string(),
++                source: "Image".into(),
++                ..Default::default()
++            })
++        })
++        .collect();
++    items.sort_by(|a, b| a.name.cmp(&b.name));
++    items
++}
++
++pub fn parse_flatpak(text: &str) -> Vec<Item> {
++    text.lines()
++        .filter_map(|l| {
++            let f: Vec<&str> = l.split('\t').collect();
++            let [name, app, version, size, installation, origin, description] = f[..] else {
++                return None;
++            };
++            Some(Item {
++                name: name.to_string(),
++                description: description.to_string(),
++                source: format!("{origin} · {installation}"),
++                version: version.to_string(),
++                size: parse_size(size),
++                remove: Some(Remove::Flatpak {
++                    app: app.to_string(),
++                    system: installation == "system",
++                }),
++                ..Default::default()
++            })
++        })
++        .collect()
++}
++
++#[derive(Deserialize)]
++struct BrewInfo {
++    formulae: Vec<Formula>,
++    casks: Vec<Cask>,
++}
++
++#[derive(Deserialize)]
++struct Formula {
++    name: String,
++    desc: Option<String>,
++    installed: Vec<Installed>,
++}
++
++#[derive(Deserialize)]
++struct Installed {
++    version: String,
++    installed_on_request: bool,
++}
++
++#[derive(Deserialize)]
++struct Cask {
++    token: String,
++    desc: Option<String>,
++    installed: Option<String>,
++}
++
++pub fn parse_brew(json: &str) -> serde_json::Result<Vec<Item>> {
++    let info: BrewInfo = serde_json::from_str(json)?;
++    let mut items: Vec<Item> = info
++        .formulae
++        .into_iter()
++        .map(|f| {
++            let on_request = f.installed.first().is_some_and(|i| i.installed_on_request);
++            Item {
++                version: f
++                    .installed
++                    .first()
++                    .map(|i| i.version.clone())
++                    .unwrap_or_default(),
++                description: f.desc.unwrap_or_default(),
++                source: "Homebrew".into(),
++                state: if on_request {
++                    String::new()
++                } else {
++                    "Dependency".into()
++                },
++                remove: Some(Remove::Brew {
++                    name: f.name.clone(),
++                    cask: false,
++                }),
++                name: f.name,
++                ..Default::default()
++            }
++        })
++        .chain(info.casks.into_iter().map(|c| Item {
++            version: c.installed.unwrap_or_default(),
++            description: c.desc.unwrap_or_default(),
++            source: "Homebrew cask".into(),
++            remove: Some(Remove::Brew {
++                name: c.token.clone(),
++                cask: true,
++            }),
++            name: c.token,
++            ..Default::default()
++        }))
++        .collect();
++    // packages you asked for come first, dependencies after
++    items.sort_by(|a, b| (!a.state.is_empty(), &a.name).cmp(&(!b.state.is_empty(), &b.name)));
++    Ok(items)
++}
++
++#[derive(Deserialize)]
++struct PodmanContainer {
++    #[serde(rename = "Id")]
++    id: String,
++    #[serde(rename = "Names")]
++    names: Vec<String>,
++    #[serde(rename = "Image")]
++    image: String,
++    #[serde(rename = "State")]
++    state: String,
++    #[serde(rename = "Status")]
++    status: String,
++    #[serde(rename = "Labels", default)]
++    labels: Option<std::collections::HashMap<String, String>>,
++}
++
++pub fn parse_podman_containers(json: &str, current: Option<&str>) -> serde_json::Result<Vec<Item>> {
++    let list: Vec<PodmanContainer> = serde_json::from_str(json)?;
++    Ok(list
++        .into_iter()
++        .map(|c| {
++            let name = c
++                .names
++                .first()
++                .cloned()
++                .unwrap_or_else(|| c.id[..12].to_string());
++            let distrobox = c
++                .labels
++                .as_ref()
++                .is_some_and(|l| l.get("manager").map(String::as_str) == Some("distrobox"));
++            let protected = (current == Some(name.as_str()))
++                .then_some("Strata is running inside this container");
++            Item {
++                description: c.image,
++                source: if distrobox { "Distrobox" } else { "Podman" }.into(),
++                version: c.status,
++                state: c.state,
++                remove: Some(if distrobox {
++                    Remove::Distrobox(name.clone())
++                } else {
++                    Remove::PodmanContainer(c.id)
++                }),
++                protected,
++                name,
++                ..Default::default()
++            }
++        })
++        .collect())
++}
++
++#[derive(Deserialize)]
++struct DockerContainer {
++    #[serde(rename = "ID")]
++    id: String,
++    #[serde(rename = "Names")]
++    names: String,
++    #[serde(rename = "Image")]
++    image: String,
++    #[serde(rename = "State")]
++    state: String,
++    #[serde(rename = "Status")]
++    status: String,
++}
++
++pub fn parse_docker_containers(lines: &str) -> serde_json::Result<Vec<Item>> {
++    lines
++        .lines()
++        .filter(|l| !l.trim().is_empty())
++        .map(|l| {
++            let c: DockerContainer = serde_json::from_str(l)?;
++            Ok(Item {
++                name: c.names,
++                description: c.image,
++                source: "Docker".into(),
++                version: c.status,
++                state: c.state,
++                remove: Some(Remove::DockerContainer(c.id)),
++                ..Default::default()
++            })
++        })
++        .collect()
++}
++
++#[derive(Deserialize)]
++struct PodmanImage {
++    #[serde(rename = "Id")]
++    id: String,
++    #[serde(rename = "Names", default)]
++    names: Option<Vec<String>>,
++    #[serde(rename = "Size")]
++    size: u64,
++}
++
++fn split_ref(reference: &str) -> (String, String) {
++    match reference.rsplit_once(':') {
++        Some((name, tag)) if !tag.contains('/') => (name.to_string(), tag.to_string()),
++        _ => (reference.to_string(), String::new()),
++    }
++}
++
++pub fn parse_podman_images(json: &str) -> serde_json::Result<Vec<Item>> {
++    let list: Vec<PodmanImage> = serde_json::from_str(json)?;
++    Ok(list
++        .into_iter()
++        .map(|i| {
++            let reference = i
++                .names
++                .as_ref()
++                .and_then(|n| n.first().cloned())
++                .unwrap_or_else(|| "<none>".into());
++            let (name, tag) = split_ref(&reference);
++            Item {
++                name,
++                version: tag,
++                description: i.id[..12.min(i.id.len())].to_string(),
++                source: "Podman".into(),
++                size: Some(i.size),
++                remove: Some(Remove::PodmanImage(i.id)),
++                ..Default::default()
++            }
++        })
++        .collect())
++}
++
++#[derive(Deserialize)]
++struct DockerImage {
++    #[serde(rename = "ID")]
++    id: String,
++    #[serde(rename = "Repository")]
++    repository: String,
++    #[serde(rename = "Tag")]
++    tag: String,
++    #[serde(rename = "Size")]
++    size: String,
++}
++
++pub fn parse_docker_images(lines: &str) -> serde_json::Result<Vec<Item>> {
++    lines
++        .lines()
++        .filter(|l| !l.trim().is_empty())
++        .map(|l| {
++            let i: DockerImage = serde_json::from_str(l)?;
++            Ok(Item {
++                name: i.repository,
++                version: i.tag,
++                description: i.id.clone(),
++                source: "Docker".into(),
++                size: parse_size(&i.size),
++                remove: Some(Remove::DockerImage(i.id)),
++                ..Default::default()
++            })
++        })
++        .collect()
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn reads_flatpak_rows() {
++        let items = parse_flatpak(
++            "Pinta\tcom.github.PintaProject.Pinta\t3.1.2\t131.7 MB\tsystem\tflathub\tEdit images\n",
++        );
++        assert_eq!(items.len(), 1);
++        assert_eq!(items[0].size, Some(131_700_000));
++        assert!(matches!(
++            &items[0].remove,
++            Some(Remove::Flatpak { system: true, .. })
++        ));
++    }
++
++    #[test]
++    fn marks_distrobox_and_current_container() {
++        let json = r#"[{"Id":"7d3e3d61c556aa","Names":["strata-dev"],"Image":"fedora-toolbox:45","State":"running","Status":"Up","Labels":{"manager":"distrobox"}}]"#;
++        let items = parse_podman_containers(json, Some("strata-dev")).unwrap();
++        assert_eq!(items[0].source, "Distrobox");
++        assert!(items[0].protected.is_some());
++    }
++
++    #[test]
++    fn reads_docker_images() {
++        let line =
++            r#"{"ID":"8c1bdbe92e92","Repository":"hello-world","Tag":"latest","Size":"21.8kB"}"#;
++        let items = parse_docker_images(line).unwrap();
++        assert_eq!(items[0].size, Some(21_800));
++    }
++}
+diff -ruN b/src/entities/catalog/mod.rs a/src/entities/catalog/mod.rs
+--- b/src/entities/catalog/mod.rs	1970-01-01 05:30:00.000000000 +0530
++++ a/src/entities/catalog/mod.rs	2026-12-15 03:12:58.381234705 +0530
+@@ -0,0 +1,4 @@
++pub mod api;
++pub mod model;
++
++pub use model::{Item, Remove, Section};
+diff -ruN b/src/entities/mod.rs a/src/entities/mod.rs
+--- b/src/entities/mod.rs	2026-12-15 03:12:58.388584460 +0530
++++ a/src/entities/mod.rs	2026-12-15 03:12:58.380760034 +0530
+@@ -1,3 +1,4 @@
++pub mod catalog;
+ pub mod deployment;
+ pub mod disk_usage;
+ pub mod package_change;
+diff -ruN b/src/features/mod.rs a/src/features/mod.rs
+--- b/src/features/mod.rs	2026-12-15 03:12:58.387929622 +0530
++++ a/src/features/mod.rs	2026-12-15 03:12:58.381860615 +0530
+@@ -1,5 +1,6 @@
+ pub mod delete_deployment;
+ pub mod filter_changes;
+ pub mod pin_deployment;
++pub mod remove_item;
+ pub mod restart;
+ pub mod rollback;
+diff -ruN b/src/features/remove_item/mod.rs a/src/features/remove_item/mod.rs
+--- b/src/features/remove_item/mod.rs	1970-01-01 05:30:00.000000000 +0530
++++ a/src/features/remove_item/mod.rs	2026-12-15 03:12:58.381808774 +0530
+@@ -0,0 +1,67 @@
++use relm4::adw::{self, prelude::*};
++use relm4::gtk;
++
++use crate::entities::catalog::{Item, Remove};
++use crate::shared::api::{Result, host};
++
++pub async fn remove(target: Remove) -> Result<()> {
++    let (program, args): (&str, Vec<String>) = match target {
++        Remove::Flatpak { app, system } => (
++            "flatpak",
++            vec![
++                "uninstall".into(),
++                "-y".into(),
++                if system { "--system" } else { "--user" }.into(),
++                app,
++            ],
++        ),
++        Remove::Brew { name, cask } => {
++            let mut a = vec!["uninstall".to_string()];
++            if cask {
++                a.push("--cask".into());
++            }
++            a.push(name);
++            ("brew", a)
++        }
++        Remove::Distrobox(name) => ("distrobox", vec!["rm".into(), "-f".into(), name]),
++        Remove::PodmanContainer(id) => ("podman", vec!["rm".into(), "-f".into(), id]),
++        Remove::DockerContainer(id) => ("docker", vec!["rm".into(), "-f".into(), id]),
++        Remove::PodmanImage(id) => ("podman", vec!["rmi".into(), id]),
++        Remove::DockerImage(id) => ("docker", vec!["rmi".into(), id]),
++    };
++    let mut cmd = host::command(program);
++    cmd.args(args);
++    host::run(cmd).await.map(drop)
++}
++
++fn consequence(target: &Remove) -> &'static str {
++    match target {
++        Remove::Flatpak { .. } => "The app is uninstalled. Its saved data stays.",
++        Remove::Brew { .. } => "The tool is uninstalled.",
++        Remove::Distrobox(_) | Remove::PodmanContainer(_) | Remove::DockerContainer(_) => {
++            "The container and everything inside it is deleted."
++        }
++        Remove::PodmanImage(_) | Remove::DockerImage(_) => {
++            "The image is deleted. Containers using it must be removed first."
++        }
++    }
++}
++
++pub fn confirm(parent: &impl IsA<gtk::Widget>, item: &Item, on_confirm: impl Fn() + 'static) {
++    if let Some(reason) = item.protected {
++        let d = adw::AlertDialog::new(Some(&format!("Can't remove {}", item.name)), Some(reason));
++        d.add_response("ok", "OK");
++        d.present(Some(parent));
++        return;
++    }
++    let Some(target) = &item.remove else { return };
++    let dialog = adw::AlertDialog::new(
++        Some(&format!("Remove {}?", item.name)),
++        Some(consequence(target)),
++    );
++    dialog.add_responses(&[("cancel", "Cancel"), ("remove", "Remove")]);
++    dialog.set_response_appearance("remove", adw::ResponseAppearance::Destructive);
++    dialog.set_close_response("cancel");
++    dialog.connect_response(Some("remove"), move |_, _| on_confirm());
++    dialog.present(Some(parent));
++}
+diff -ruN b/src/pages/catalog.rs a/src/pages/catalog.rs
+--- b/src/pages/catalog.rs	1970-01-01 05:30:00.000000000 +0530
++++ a/src/pages/catalog.rs	2026-12-15 03:12:58.382402793 +0530
+@@ -0,0 +1,147 @@
++use std::collections::HashMap;
++
++use relm4::adw;
++use relm4::gtk::{self, prelude::*};
++
++use crate::entities::catalog::{Item, Section};
++use crate::shared::lib::format::human;
++use crate::shared::ui::{Variant, icon_button, label, page, page_header, skeleton_table};
++use crate::widgets::catalog_table::CatalogTable;
++
++pub enum CatalogState<'a> {
++    Loading,
++    Failed(&'a str),
++    Ready(&'a [Item], &'a [String]),
++}
++
++struct View {
++    root: gtk::Box,
++    table: CatalogTable,
++    body: gtk::Stack,
++    message: adw::StatusPage,
++    summary: gtk::Label,
++    notes: gtk::Label,
++    search: gtk::SearchEntry,
++}
++
++pub struct CatalogPage {
++    pub root: gtk::Stack,
++    views: HashMap<Section, View>,
++}
++
++impl CatalogPage {
++    pub fn new(
++        on_remove: impl Fn(Item) + Clone + 'static,
++        on_reload: impl Fn(Section) + Clone + 'static,
++    ) -> Self {
++        let root = gtk::Stack::builder()
++            .transition_type(gtk::StackTransitionType::Crossfade)
++            .transition_duration(100)
++            .build();
++        let mut views = HashMap::new();
++        for section in Section::ALL {
++            let v = page();
++            let head = gtk::Box::builder().spacing(12).build();
++            let title = page_header(section.title(), section.subtitle());
++            title.set_hexpand(true);
++            let reload = icon_button("view-refresh-symbolic", "Reload", Variant::Ghost);
++            {
++                let r = on_reload.clone();
++                reload.connect_clicked(move |_| r(section));
++            }
++            head.append(&title);
++            head.append(&reload);
++            v.append(&head);
++
++            let search = gtk::SearchEntry::builder()
++                .placeholder_text(format!("Search {}", section.title().to_lowercase()))
++                .width_request(320)
++                .css_classes(["input"])
++                .build();
++            let summary = label("", &["page-subtitle"]);
++            summary.set_hexpand(true);
++            summary.set_xalign(1.0);
++            let notes = label("", &["notice"]);
++            notes.set_visible(false);
++            let bar = gtk::Box::builder().spacing(12).build();
++            bar.append(&search);
++            bar.append(&summary);
++            v.append(&bar);
++            v.append(&notes);
++
++            let r = on_remove.clone();
++            let table = CatalogTable::new(section, r);
++            let t = table.clone();
++            search.connect_search_changed(move |e| t.set_query(&e.text()));
++            let message = adw::StatusPage::builder().vexpand(true).build();
++            let body = gtk::Stack::new();
++            body.add_named(&skeleton_table(8), Some("loading"));
++            body.add_named(&table.root, Some("table"));
++            body.add_named(&message, Some("message"));
++            v.append(&body);
++            root.add_named(&v, Some(section.title()));
++            views.insert(
++                section,
++                View {
++                    root: v,
++                    table,
++                    body,
++                    message,
++                    summary,
++                    notes,
++                    search,
++                },
++            );
++        }
++        Self { root, views }
++    }
++
++    pub fn show(&self, section: Section) {
++        if let Some(v) = self.views.get(&section) {
++            self.root.set_visible_child(&v.root);
++        }
++    }
++
++    pub fn focus_search(&self, section: Section) {
++        if let Some(v) = self.views.get(&section) {
++            v.search.grab_focus();
++        }
++    }
++
++    pub fn render(&self, section: Section, state: CatalogState) {
++        let Some(v) = self.views.get(&section) else {
++            return;
++        };
++        match state {
++            CatalogState::Loading => {
++                v.body.set_visible_child_name("loading");
++                v.summary.set_label("");
++            }
++            CatalogState::Failed(e) => {
++                v.message.set_icon_name(Some("dialog-warning-symbolic"));
++                v.message.set_title("Couldn't load");
++                v.message.set_description(Some(e));
++                v.body.set_visible_child_name("message");
++            }
++            CatalogState::Ready(items, notes) => {
++                v.notes.set_label(&notes.join(" · "));
++                v.notes.set_visible(!notes.is_empty());
++                let total: u64 = items.iter().filter_map(|i| i.size).sum();
++                v.summary.set_label(&if total > 0 {
++                    format!("{} items · {}", items.len(), human(total))
++                } else {
++                    format!("{} items", items.len())
++                });
++                if items.is_empty() {
++                    v.message.set_icon_name(Some(section.icon()));
++                    v.message.set_title("Nothing here yet");
++                    v.message.set_description(None);
++                    v.body.set_visible_child_name("message");
++                } else {
++                    v.table.set_items(items);
++                    v.body.set_visible_child_name("table");
++                }
++            }
++        }
++    }
++}
+diff -ruN b/src/pages/mod.rs a/src/pages/mod.rs
+--- b/src/pages/mod.rs	2026-12-15 03:12:58.387257752 +0530
++++ a/src/pages/mod.rs	2026-12-15 03:12:58.382459010 +0530
+@@ -1,3 +1,4 @@
++pub mod catalog;
+ pub mod changes;
+ pub mod deployment_detail;
+ pub mod deployments;
+diff -ruN b/src/shared/lib/format.rs a/src/shared/lib/format.rs
+--- b/src/shared/lib/format.rs	2026-12-15 03:12:58.389083046 +0530
++++ a/src/shared/lib/format.rs	2026-12-15 03:12:58.380254032 +0530
+@@ -19,6 +19,24 @@
+         .unwrap_or_default()
+ }
+ 
++pub fn parse_size(text: &str) -> Option<u64> {
++    let t = text.trim().replace('\u{a0}', " ");
++    let split = t.find(|c: char| c.is_ascii_alphabetic())?;
++    let value: f64 = t[..split].trim().parse().ok()?;
++    let mult = match t[split..].trim().to_ascii_lowercase().as_str() {
++        "b" | "bytes" => 1.0,
++        "kb" | "k" => 1e3,
++        "mb" | "m" => 1e6,
++        "gb" | "g" => 1e9,
++        "tb" | "t" => 1e12,
++        "kib" => 1024.0,
++        "mib" => 1024.0 * 1024.0,
++        "gib" => 1024.0 * 1024.0 * 1024.0,
++        _ => return None,
++    };
++    Some((value * mult).round() as u64)
++}
++
+ #[cfg(test)]
+ mod tests {
+     use super::*;
+@@ -29,3 +47,11 @@
+         assert_eq!(human(1_500_000), "1.5 MB");
+     }
++
++    #[test]
++    fn parses_tool_sizes() {
++        assert_eq!(parse_size("15.5 MB"), Some(15_500_000));
++        assert_eq!(parse_size("21.8kB"), Some(21_800));
++        assert_eq!(parse_size("2 GiB"), Some(2_147_483_648));
++        assert_eq!(parse_size("N/A"), None);
++    }
+ }
+diff -ruN b/src/widgets/catalog_table.rs a/src/widgets/catalog_table.rs
+--- b/src/widgets/catalog_table.rs	1970-01-01 05:30:00.000000000 +0530
++++ a/src/widgets/catalog_table.rs	2026-12-15 03:12:58.382291878 +0530
+@@ -0,0 +1,173 @@
++use std::cell::RefCell;
++use std::rc::Rc;
++
++use relm4::gtk::{self, gio, glib, prelude::*};
++
++use crate::entities::catalog::{Item, Section};
++use crate::shared::lib::format::human;
++use crate::shared::ui::{
++    Size, Tone, Variant, badge, button, column, item_data, label, replace_all, table_frame,
++    text_column,
++};
++
++#[derive(Clone)]
++pub struct CatalogTable {
++    pub root: gtk::ScrolledWindow,
++    store: gio::ListStore,
++    filter: gtk::CustomFilter,
++    query: Rc<RefCell<String>>,
++}
++
++struct Row(Item);
++
++fn state_tone(state: &str) -> Tone {
++    match state {
++        "running" => Tone::Positive,
++        "exited" | "stopped" | "created" => Tone::Neutral,
++        "Dependency" => Tone::Neutral,
++        _ => Tone::Info,
++    }
++}
++
++impl CatalogTable {
++    pub fn new(section: Section, on_remove: impl Fn(Item) + 'static) -> Self {
++        let on_remove = Rc::new(on_remove);
++        let store = gio::ListStore::new::<glib::BoxedAnyObject>();
++        let query = Rc::new(RefCell::new(String::new()));
++        let filter = gtk::CustomFilter::new({
++            let query = query.clone();
++            move |obj| {
++                let q = query.borrow().to_lowercase();
++                let Some(obj) = obj.downcast_ref::<glib::BoxedAnyObject>() else {
++                    return true;
++                };
++                let r = obj.borrow::<Row>();
++                q.is_empty()
++                    || [&r.0.name, &r.0.description, &r.0.source]
++                        .iter()
++                        .any(|s| s.to_lowercase().contains(&q))
++            }
++        });
++        let model = gtk::FilterListModel::new(Some(store.clone()), Some(filter.clone()));
++        let view = gtk::ColumnView::builder()
++            .model(&gtk::NoSelection::new(Some(model)))
++            .show_row_separators(true)
++            .reorderable(false)
++            .css_classes(["data-table"])
++            .build();
++
++        view.append_column(&column(
++            "Name",
++            true,
++            |_| {
++                let b = gtk::Box::new(gtk::Orientation::Vertical, 2);
++                let t = label("", &["cell-title"]);
++                t.set_ellipsize(gtk::pango::EllipsizeMode::End);
++                let s = label("", &["cell-sub"]);
++                s.set_ellipsize(gtk::pango::EllipsizeMode::End);
++                b.append(&t);
++                b.append(&s);
++                b
++            },
++            |b: &gtk::Box, r: &Row| {
++                if let Some(t) = b.first_child().and_downcast::<gtk::Label>() {
++                    t.set_label(&r.0.name);
++                }
++                if let Some(s) = b.last_child().and_downcast::<gtk::Label>() {
++                    s.set_label(&r.0.description);
++                    s.set_tooltip_text(Some(&r.0.description));
++                    s.set_visible(!r.0.description.is_empty());
++                }
++            },
++        ));
++        let source_title = if section == Section::BuiltIn {
++            "Version"
++        } else {
++            "Source"
++        };
++        let source = text_column(source_title, false, &["cell-dim"], move |r: &Row| {
++            if section == Section::BuiltIn {
++                r.0.version.clone()
++            } else {
++                r.0.source.clone()
++            }
++        });
++        source.set_fixed_width(170);
++        view.append_column(&source);
++        if !matches!(section, Section::BuiltIn) {
++            let title = match section {
++                Section::Containers => "Status",
++                Section::Images => "Tag",
++                _ => "Version",
++            };
++            let version = text_column(title, false, &["cell-dim"], |r: &Row| r.0.version.clone());
++            version.set_fixed_width(150);
++            view.append_column(&version);
++        }
++        if matches!(section, Section::Containers | Section::Tools) {
++            let state = column(
++                "",
++                false,
++                |_| gtk::Box::new(gtk::Orientation::Horizontal, 0),
++                |b: &gtk::Box, r: &Row| {
++                    while let Some(c) = b.first_child() {
++                        b.remove(&c);
++                    }
++                    if !r.0.state.is_empty() {
++                        b.append(&badge(&r.0.state, state_tone(&r.0.state)));
++                    }
++                },
++            );
++            state.set_fixed_width(120);
++            view.append_column(&state);
++        }
++        if section != Section::Containers {
++            let size = text_column("Size", false, &["numeric"], |r: &Row| {
++                r.0.size.map(human).unwrap_or_else(|| "—".into())
++            });
++            size.set_fixed_width(100);
++            view.append_column(&size);
++        }
++        if section != Section::BuiltIn {
++            let actions = column(
++                "",
++                false,
++                move |item| {
++                    let b = button("Remove", Variant::Destructive, Size::Small);
++                    b.set_halign(gtk::Align::End);
++                    let (weak, ev) = (item.downgrade(), on_remove.clone());
++                    b.connect_clicked(move |_| {
++                        if let Some(i) = weak
++                            .upgrade()
++                            .and_then(|i| item_data(&i, |r: &Row| r.0.clone()))
++                        {
++                            ev(i);
++                        }
++                    });
++                    b
++                },
++                |b: &gtk::Button, r: &Row| {
++                    b.set_visible(r.0.remove.is_some());
++                    b.set_tooltip_text(r.0.protected.or(Some("Remove")));
++                },
++            );
++            actions.set_fixed_width(110);
++            view.append_column(&actions);
++        }
++        Self {
++            root: table_frame(&view),
++            store,
++            filter,
++            query,
++        }
++    }
++
++    pub fn set_items(&self, items: &[Item]) {
++        replace_all(&self.store, items.iter().cloned().map(Row));
++    }
++
++    pub fn set_query(&self, q: &str) {
++        *self.query.borrow_mut() = q.to_string();
++        self.filter.changed(gtk::FilterChange::Different);
++    }
++}
+diff -ruN b/src/widgets/mod.rs a/src/widgets/mod.rs
+--- b/src/widgets/mod.rs	2026-12-15 03:12:58.387427283 +0530
++++ a/src/widgets/mod.rs	2026-12-15 03:12:58.382258570 +0530
+@@ -1,3 +1,4 @@
++pub mod catalog_table;
+ pub mod changes_table;
+ pub mod deployments_table;
+ pub mod sidebar;
+diff -ruN b/src/widgets/sidebar.rs a/src/widgets/sidebar.rs
+--- b/src/widgets/sidebar.rs	2026-12-15 03:12:58.387468453 +0530
++++ a/src/widgets/sidebar.rs	2026-12-15 03:12:58.382189349 +0530
+@@ -4,6 +4,7 @@
+ use relm4::adw::{self, prelude::*};
+ use relm4::gtk;
+ 
++use crate::entities::catalog::Section;
+ use crate::entities::deployment::Status;
+ use crate::entities::deployment::ui::role_info;
+ use crate::shared::ui::{Variant, copy_value, icon_button, label};
+@@ -13,6 +14,7 @@
+     Deployments,
+     Changes,
+     Storage,
++    Catalog(Section),
+ }
+ 
+ #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+@@ -34,7 +36,10 @@
+ ];
+ 
+ fn items() -> Vec<(NavItem, &'static str, &'static str)> {
+-    SYSTEM.to_vec()
++    SYSTEM
++        .into_iter()
++        .chain(Section::ALL.map(|s| (NavItem::Catalog(s), s.title(), s.icon())))
++        .collect()
+ }
+ 
+ const WIDE: i32 = 232;
+@@ -57,6 +62,7 @@
+     pub root: gtk::Box,
+     rows: Vec<NavRow>,
+     list_section: gtk::Box,
++    catalog_heading: gtk::Label,
+     list: gtk::Box,
+     deployment_rows: RefCell<Vec<gtk::Button>>,
+     signature: RefCell<String>,
+@@ -113,6 +119,14 @@
+             .spacing(2)
+             .css_classes(["sidebar-section"])
+             .build();
++        let catalog = gtk::Box::builder()
++            .orientation(gtk::Orientation::Vertical)
++            .spacing(2)
++            .css_classes(["sidebar-section"])
++            .build();
++        let catalog_heading = label("Catalog", &["sidebar-heading"]);
++        catalog_heading.set_tooltip_text(Some("What's installed and where it came from"));
++        catalog.append(&catalog_heading);
+         let mut rows = Vec::new();
+         for (item, title, icon) in items() {
+             let name = label(title, &["item-label"]);
+@@ -125,7 +139,11 @@
+                 .build();
+             let ev = on_event.clone();
+             button.connect_clicked(move |_| ev(SidebarEvent::Nav(item)));
+-            actions.append(&button);
++            if matches!(item, NavItem::Catalog(_)) {
++                catalog.append(&button);
++            } else {
++                actions.append(&button);
++            }
+             rows.push(NavRow { button, name, meta });
+         }
+ 
+@@ -146,6 +164,7 @@
+             .build();
+         scroll_body.append(&actions);
+         scroll_body.append(&section);
++        scroll_body.append(&catalog);
+         let scroller = gtk::ScrolledWindow::builder()
+             .hscrollbar_policy(gtk::PolicyType::Never)
+             .vexpand(true)
+@@ -185,6 +204,7 @@
+             root,
+             rows,
+             list_section,
++            catalog_heading,
+             list,
+             deployment_rows: RefCell::new(Vec::new()),
+             signature: RefCell::new(String::new()),
+@@ -220,6 +240,7 @@
+                 w.set_visible(!c);
+             }
+             this.list_section.set_visible(!c);
++            this.catalog_heading.set_visible(!c);
+             for r in &this.rows {
+                 r.name.set_visible(!c);
+                 r.meta.set_visible(!c && !r.meta.label().is_empty());

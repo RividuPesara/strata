@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Strata
+Comment=Inspect, compare, pin and roll back system deployments
+Exec=strata
+Icon=io.github.strata.Strata
+Terminal=false
+Type=Application
+Categories=System;Settings;GTK;
+Keywords=ostree;rpm-ostree;bootc;rollback;update;deployment;
+StartupNotify=true
+StartupWMClass=io.github.strata.Strata
